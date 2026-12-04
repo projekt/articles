@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 4
 reading_time: "7 minutes"
-canonical_url: "https://projekt.github.io/articles/04_functional_programming.html"
+canonical_url: "https://projekt.github.io/articles/04_functional_programming/"
 ---
 
 # Programming Paradigms Series - Article 4: Functional Programming
@@ -58,6 +58,7 @@ void main() {
   int sum = numbers
       .map((n) => n * n)           // Transform each number to its square
       .reduce((a, b) => a + b);    // Combine all squares into sum
+  // Note: reduce() throws on an empty list – use .fold(0, (a, b) => a + b) when the list may be empty
 
   print('Sum of squares: $sum');   // Output: 55
 
@@ -80,6 +81,8 @@ void main() {
 
   print('Original: $originalList');  // [1, 2, 3] - unchanged
   print('New: $newList');            // [1, 2, 3, 4]
+  // Note: `final` only prevents reassignment – the list itself can still be changed.
+  // For a truly immutable list use a const list or List.unmodifiable(...).
 }
 
 // Pure function - no side effects
@@ -98,15 +101,15 @@ void incrementCounter() {
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║         🧮 FUNCTIONAL TRANSFORMATION PIPELINE 🧮         ║
+║         FUNCTIONAL TRANSFORMATION PIPELINE                ║
 ╚═══════════════════════════════════════════════════════════╝
 
-Input Data: [1, 2, 3, 4, 5] 📥
+Input Data: [1, 2, 3, 4, 5]
      │
      │ map(n => n²)
      ▼
 ┌─────────────────────┐
-│  🔄 TRANSFORM       │
+│  TRANSFORM          │
 │  ───────────────    │
 │  [1, 4, 9, 16, 25]  │  ← Each element squared
 └──────────┬──────────┘
@@ -114,7 +117,7 @@ Input Data: [1, 2, 3, 4, 5] 📥
            │ reduce((a, b) => a + b)
            ▼
 ┌─────────────────────┐
-│  ➕ AGGREGATE       │
+│  AGGREGATE          │
 │  ───────────────    │
 │  1 + 4 = 5          │
 │  5 + 9 = 14         │
@@ -123,48 +126,48 @@ Input Data: [1, 2, 3, 4, 5] 📥
 └──────────┬──────────┘
            │
            ▼
-    Result: 55 ✨ 📤
+    Result: 55
 
-🎯 Pure functions → Predictable results → No side effects
+Pure functions → Predictable results → No side effects
 ```
 
 ## Pure vs Impure Functions
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                  ✅ PURE FUNCTION ✅                         ║
+║                  PURE FUNCTION                                ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
 ║  int add(int a, int b) {                                      ║
-║    return a + b;     // Same input → Same output ✓           ║
-║  }                   // No side effects ✓                    ║
+║    return a + b;     // Same input → Same output ✓            ║
+║  }                   // No side effects ✓                     ║
 ║                                                               ║
-║  📊 Properties:                                               ║
-║  ✓ Deterministic (100% predictable)                          ║
-║  ✓ No side effects (doesn't change external state)           ║
-║  ✓ Easy to test (input → output, that's it!)                ║
-║  ✓ Can be cached (memoization works perfectly)               ║
-║  ✓ Thread-safe (parallel execution friendly)                 ║
+║  Properties:                                                  ║
+║  ✓ Deterministic (100% predictable)                           ║
+║  ✓ No side effects (doesn't change external state)            ║
+║  ✓ Easy to test (input → output, that's it!)                  ║
+║  ✓ Can be cached (memoization works perfectly)                ║
+║  ✓ Thread-safe (parallel execution friendly)                  ║
 ║                                                               ║
 ║  Example: add(2, 3) ALWAYS returns 5                          ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║                  ❌ IMPURE FUNCTION ❌                        ║
+║                  IMPURE FUNCTION                              ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
 ║  int counter = 0;                                             ║
 ║  void increment() {                                           ║
-║    counter++;        // Modifies external state ✗            ║
-║    print(counter);   // Has side effect (I/O) ✗             ║
+║    counter++;        // Modifies external state ✗             ║
+║    print(counter);   // Has side effect (I/O) ✗               ║
 ║  }                                                            ║
 ║                                                               ║
-║  ⚠️ Issues:                                                   ║
-║  ✗ Unpredictable results (depends on external state)         ║
-║  ✗ Hard to test (need to set up external state)             ║
-║  ✗ Can cause bugs in concurrent code (race conditions)       ║
-║  ✗ Difficult to reason about (hidden dependencies)           ║
-║  ✗ Cannot be safely cached                                   ║
+║  Issues:                                                      ║
+║  ✗ Unpredictable results (depends on external state)          ║
+║  ✗ Hard to test (need to set up external state)               ║
+║  ✗ Can cause bugs in concurrent code (race conditions)        ║
+║  ✗ Difficult to reason about (hidden dependencies)            ║
+║  ✗ Cannot be safely cached                                    ║
 ║                                                               ║
 ║  Example: increment() returns different values each time      ║
 ╚═══════════════════════════════════════════════════════════════╝
@@ -174,10 +177,10 @@ Input Data: [1, 2, 3, 4, 5] 📥
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║           🔄 MUTABLE vs 🔒 IMMUTABLE 🔒                      ║
+║           MUTABLE vs IMMUTABLE                                ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-🔴 Mutable Approach (Imperative):
+Mutable Approach (Imperative):
 ┌──────────────────┐
 │ List: [1, 2, 3]  │ ← Original object
 │ Memory: 0x1000   │
@@ -185,15 +188,15 @@ Input Data: [1, 2, 3, 4, 5] 📥
          │ .add(4)  ← Modifies in place
          ▼
 ┌──────────────────┐
-│ List: [1,2,3,4]  │ ← Same object, changed! ⚠️
+│ List: [1,2,3,4]  │ ← Same object, changed!
 │ Memory: 0x1000   │ ← Same memory address
 └──────────────────┘
 
-⚠️ Problem: Other references are affected!
+ Problem: Other references are affected!
    If someone else had a reference to this list,
    they'll see the change unexpectedly.
 
-🟢 Immutable Approach (Functional):
+Immutable Approach (Functional):
 ┌──────────────────┐
 │ List: [1, 2, 3]  │ ─────────► Still [1, 2, 3] ✓
 │ Memory: 0x1000   │            Original unchanged!
@@ -205,7 +208,7 @@ Input Data: [1, 2, 3, 4, 5] 📥
 │ Memory: 0x2000   │ ← Different memory address
 └──────────────────┘
 
-✅ Benefit: Predictable, safe, no surprises!
+Benefit: Predictable, safe, no surprises!
    Original data is preserved, easier to reason about.
 ```
 
@@ -213,19 +216,19 @@ Input Data: [1, 2, 3, 4, 5] 📥
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║            🎯 HIGHER-ORDER FUNCTIONS 🎯                      ║
+║            HIGHER-ORDER FUNCTIONS                             ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 A Higher-Order Function is a function that:
-  1️⃣ Takes functions as parameters, OR
-  2️⃣ Returns a function as a result
+  1. Takes functions as parameters, OR
+  2. Returns a function as a result
 
 ┌─────────────────────────────────────────────────────────┐
-│         Higher-Order Function Example                   │
+│         Higher-Order Function Example                    │
 │                                                          │
 │  applyOperation(numbers, operation)                      │
 │         │              │                                 │
-│    📦 Data         🔧 Function                           │
+│    Data         Function                                 │
 │    to process      to apply                              │
 └─────────┬───────────────┬──────────────────────────────┘
           │               │
@@ -236,12 +239,12 @@ A Higher-Order Function is a function that:
                   │
                   ▼
           ┌───────────────┐
-          │  🔄 Apply to  │
+          │  Apply to     │
           │  all elements │
           └───────┬───────┘
                   │
                   ▼
-         [2, 4, 6, 8, 10] ✨
+         [2, 4, 6, 8, 10]
 
 Benefits:
 ✓ Code reusability (same function, different operations)

@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 7
 reading_time: "10 minutes"
-canonical_url: "https://projekt.github.io/articles/07_summary.html"
+canonical_url: "https://projekt.github.io/articles/07_summary/"
 ---
 
 # Programming Paradigms Series - Article 7: Choosing the Right Paradigm - Summary and Best Practices
@@ -44,76 +44,76 @@ Let's solve the same problem using different paradigms to see how they differ.
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║          🎯 SAME PROBLEM, 3 DIFFERENT SOLUTIONS 🎯          ║
+║          SAME PROBLEM, 3 DIFFERENT SOLUTIONS                  ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-🎯 Problem: Find products under $50 and sum their prices
+Problem: Find products under $50 and sum their prices
 
-📥 Input: [Book:$25, Laptop:$850, Mouse:$15, Keyboard:$45, Monitor:$200]
+Input: [Book:$25, Laptop:$850, Mouse:$15, Keyboard:$45, Monitor:$200]
 
 ╔═══════════════════════════════════════════════════════════════╗
-║            💡 IMPERATIVE APPROACH 💡                         ║
+║            IMPERATIVE APPROACH                                ║
 ╠═══════════════════════════════════════════════════════════════╣
-║ Step 1: 📝 Create empty list                                  ║
-║ Step 2: 🔢 Create sum variable = 0                            ║
-║ Step 3: 🔄 Loop through products                              ║
-║   └─► ❓ If price < 50                                        ║
-║       ├─► ➕ Add to list                                      ║
-║       └─► 🧮 Add price to sum                                 ║
+║ Step 1: Create empty list                                     ║
+║ Step 2: Create sum variable = 0                               ║
+║ Step 3: Loop through products                                 ║
+║   └─► If price < 50                                           ║
+║       ├─► Add to list                                         ║
+║       └─► Add price to sum                                    ║
 ║                                                               ║
-║ 🎯 Focus: HOW to do it (explicit control)                    ║
-║ 📊 Lines of code: ~10                                         ║
-║ ⚙️ Control: 🟢🟢🟢🟢🟢 (Maximum - you control everything)     ║
-║ 📖 Readability: 🟡🟡🟡 (Medium - need to trace logic)        ║
+║ Focus: HOW to do it (explicit control)                        ║
+║ Lines of code: ~10                                            ║
+║ Control: (Maximum - you control everything)                   ║
+║ Readability: (Medium - need to trace logic)                   ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║         🏛️ OBJECT-ORIENTED APPROACH 🏛️                      ║
+║         OBJECT-ORIENTED APPROACH                              ║
 ╠═══════════════════════════════════════════════════════════════╣
-║ 📦 Product class with:                                        ║
+║ Product class with:                                           ║
 ║   • Properties: name, price                                   ║
 ║   • Method: isAffordable() ✓                                  ║
 ║                                                               ║
-║ 🛒 ShoppingCart class with:                                   ║
-║   • Method: getAffordableProducts() 🔍                        ║
-║   • Method: calculateTotal() 🧮                               ║
+║ ShoppingCart class with:                                      ║
+║   • Method: getAffordableProducts()                           ║
+║   • Method: calculateTotal()                                  ║
 ║                                                               ║
-║ 🎯 Focus: OBJECTS and their behaviors                        ║
-║ 📊 Lines of code: ~25 (but highly reusable!)                 ║
-║ ⚙️ Control: 🟡🟡🟡 (Medium - encapsulated logic)              ║
-║ 📖 Readability: 🟢🟢🟢🟢 (High - self-documenting)           ║
-║ ♻️ Reusability: 🟢🟢🟢🟢🟢 (Excellent!)                      ║
+║ Focus: OBJECTS and their behaviors                            ║
+║ Lines of code: ~25 (but highly reusable!)                     ║
+║ Control: (Medium - encapsulated logic)                        ║
+║ Readability: (High - self-documenting)                        ║
+║ Reusability: (Excellent!)                                     ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║           🧮 FUNCTIONAL APPROACH 🧮                           ║
+║           FUNCTIONAL APPROACH                                 ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║ products                                                      ║
-║   .where(price < 50)      ← 🔍 Filter                         ║
-║   .map(get price)         ← 🔄 Transform                      ║
-║   .reduce(sum)            ← ➕ Aggregate                       ║
+║   .where(price < 50)      ← Filter                            ║
+║   .map(get price)         ← Transform                         ║
+║   .reduce(sum)            ← Aggregate                         ║
 ║                                                               ║
-║ 🎯 Focus: TRANSFORMATION pipeline                            ║
-║ 📊 Lines of code: ~3 (most concise!)                          ║
-║ ⚙️ Control: 🔵 (Low - declarative style)                      ║
-║ 📖 Readability: 🟢🟢🟢🟢🟢 (Excellent - clear intent)        ║
-║ 🧪 Testability: 🟢🟢🟢🟢🟢 (Perfect - pure functions)        ║
+║ Focus: TRANSFORMATION pipeline                                ║
+║ Lines of code: ~3 (most concise!)                             ║
+║ Control: (Low - declarative style)                            ║
+║ Readability: (Excellent - clear intent)                       ║
+║ Testability: (Perfect - pure functions)                       ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────────────────────────┐
-│                    📤 OUTPUT (All Approaches) 📤              │
+│                    OUTPUT (All Approaches)                    │
 ├───────────────────────────────────────────────────────────────┤
 │                                                               │
-│  ✅ Affordable Products:                                      │
-│     • Book: $25 📚                                            │
-│     • Mouse: $15 🖱️                                           │
-│     • Keyboard: $45 ⌨️                                        │
+│  Affordable Products:                                         │
+│     • Book: $25                                               │
+│     • Mouse: $15                                              │
+│     • Keyboard: $45                                           │
 │                                                               │
-│  💰 Total: $85                                                │
+│  Total: $85                                                   │
 │                                                               │
 └───────────────────────────────────────────────────────────────┘
 
-🏆 Winner depends on context:
+Winner depends on context:
   • Need speed? → Imperative
   • Building a system? → OOP
   • Processing data? → Functional
@@ -319,15 +319,15 @@ All work together seamlessly in Dart!
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║        🤔 PARADIGM DECISION TREE 🤔                          ║
+║        PARADIGM DECISION TREE                                 ║
 ║        "Which approach should I use?"                         ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-                    🎯 Start: Analyze Your Problem
+                    Start: Analyze Your Problem
                               │
                               ▼
                   ┌───────────────────────┐
-                  │ ❓ Is it UI-related?  │
+                  │ Is it UI-related?     │
                   │    (Forms, layouts,   │
                   │     components)       │
                   └───────┬───────────────┘
@@ -335,7 +335,7 @@ All work together seamlessly in Dart!
                   ┌───────┴──────┐
                   ▼              ▼
            ┌──────────┐    ┌─────────────────────┐
-           │📋DECLARATIVE│  │ ❓ Complex system   │
+           │DECLARATIVE│    │ Complex system      │
            │           │    │ with many entities? │
            │• Flutter  │    │ (Users, products,   │
            │• HTML/CSS │    │  orders...)         │
@@ -344,7 +344,7 @@ All work together seamlessly in Dart!
                             ┌──────┴──────┐
                             ▼             ▼
                     ┌────────────┐  ┌──────────────────┐
-                    │ 🏛️ OOP    │  │ ❓ Data processing│
+                    │ OOP       │  │ Data processing   │
                     │           │  │ / transformation? │
                     │• Model    │  │ (Filter, map,     │
                     │  entities │  │  aggregate)       │
@@ -353,7 +353,7 @@ All work together seamlessly in Dart!
                     └────────────┘  ┌────┴──────┐
                                     ▼           ▼
                               ┌──────────┐  ┌────────────┐
-                              │🧮FUNCTIONAL│ │ ❓ Simple  │
+                              │FUNCTIONAL│  │ Simple     │
                               │          │  │ sequential │
                               │• Pure    │  │ task?      │
                               │  functions│  └─────┬──────┘
@@ -361,13 +361,13 @@ All work together seamlessly in Dart!
                               └──────────┘  ┌─────┴──────┐
                                             ▼            ▼
                                      ┌──────────┐  ┌──────────┐
-                                     │📊PROCEDURAL│ │💡IMPERATIVE│
+                                     │PROCEDURAL│  │IMPERATIVE│
                                      │          │  │          │
                                      │• Reusable│  │• Explicit│
                                      │  routines│  │  control │
                                      └──────────┘  └──────────┘
 
-Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | 💡 Imperative
+Legend: Declarative | OOP | Functional | Procedural | Imperative
 ```
 
 ### When to Use Each Paradigm
@@ -402,9 +402,9 @@ Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | �
 Mobile App Development
 ┌────────────────────────────────┐
 │ UI Layer      → DECLARATIVE    │ (Flutter widgets)
-│ Business Logic → OOP            │ (Classes & objects)
-│ Data Transform → FUNCTIONAL     │ (Map, filter, reduce)
-│ State Updates  → IMPERATIVE     │ (Explicit changes)
+│ Business Logic → OOP           │ (Classes & objects)
+│ Data Transform → FUNCTIONAL    │ (Map, filter, reduce)
+│ State Updates  → IMPERATIVE    │ (Explicit changes)
 └────────────────────────────────┘
 
 Data Science Pipeline
@@ -444,7 +444,7 @@ Web Backend API
 ### Guidelines
 
 ```
-✅ DO:
+DO:
 ┌─────────────────────────────────────────────────────┐
 │ • Use OOP to model domain entities (User, Product)  │
 │ • Use functional methods for data transformation    │
@@ -453,7 +453,7 @@ Web Backend API
 │ • Choose paradigm based on problem domain           │
 └─────────────────────────────────────────────────────┘
 
-❌ DON'T:
+DON'T:
 ┌─────────────────────────────────────────────────────┐
 │ • Mix paradigms within a single function            │
 │ • Force OOP when simple functions would work        │

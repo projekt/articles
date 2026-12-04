@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 6
 reading_time: "6 minutes"
-canonical_url: "https://projekt.github.io/articles/06_procedural_programming.html"
+canonical_url: "https://projekt.github.io/articles/06_procedural_programming/"
 ---
 
 # Programming Paradigms Series - Article 6: Procedural Programming
@@ -122,11 +122,11 @@ String getLetterGrade(double average) {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║            📊 PROCEDURAL PROGRAM FLOW 📊                     ║
+║            PROCEDURAL PROGRAM FLOW                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
                     ┌────────────┐
-                    │  🎯 main() │
+                    │  main()    │
                     │   (Entry)  │
                     └─────┬──────┘
                           │
@@ -134,7 +134,7 @@ String getLetterGrade(double average) {
         │                 │                 │
         ▼                 ▼                 ▼
 ┌───────────────┐  ┌──────────────┐  ┌─────────────┐
-│ 🖨️ display   │  │ 🧮 calculate │  │ 📈 find     │
+│ display       │  │ calculate    │  │ find        │
 │   Grades()    │  │   Average()  │  │   Highest() │
 │ ─────────     │  │ ────────     │  │ ─────────   │
 │ Print all     │  │ Sum & divide │  │ Compare all │
@@ -142,13 +142,13 @@ String getLetterGrade(double average) {
                           │
                           ▼
                    ┌──────────────┐
-                   │ 🎓 getLetter │
+                   │ getLetter    │
                    │   Grade()    │
                    │ ────────     │
                    │ A, B, C, D, F│
                    └──────────────┘
 
-🔑 Key: Each procedure is a reusable unit that:
+Key: Each procedure is a reusable unit that:
    ✓ Performs one specific task
    ✓ Can be called multiple times
    ✓ Operates on shared data (grades list)
@@ -159,37 +159,37 @@ String getLetterGrade(double average) {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏗️ PROCEDURAL STRUCTURE 🏗️                     ║
+║              PROCEDURAL STRUCTURE                             ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 main()
   │
-  ├─► 📞 Call procedure_1(data)
+  ├─► Call procedure_1(data)
   │     │
-  │     └─► ⚙️ Process data
-  │         └─► 📤 Return result
+  │     └─► Process data
+  │         └─► Return result
   │
-  ├─► 📞 Call procedure_2(data)
+  ├─► Call procedure_2(data)
   │     │
-  │     └─► ⚙️ Process data
-  │         └─► 📤 Return result
+  │     └─► Process data
+  │         └─► Return result
   │
-  └─► 📞 Call procedure_3(data)
+  └─► Call procedure_3(data)
         │
-        └─► ⚙️ Process data
-            └─► 📤 Return result
+        └─► Process data
+            └─► Return result
 
 Key Characteristics:
 ┌─────────────────────────────────────────────┐
-│ 📐 Top-down design                          │
-│ 🔄 Structured programming                   │
-│ 📊 Data passed between procedures           │
-│ 🔧 Procedures are independent units         │
-│ ♻️ Code reusability through functions       │
-│ 📝 Sequential execution flow                │
+│ Top-down design                             │
+│ Structured programming                      │
+│ Data passed between procedures              │
+│ Procedures are independent units            │
+│ Code reusability through functions          │
+│ Sequential execution flow                   │
 └─────────────────────────────────────────────┘
 
-Real-World Analogy: 🏭 Assembly Line
+Real-World Analogy: Assembly Line
 ┌──────────┐    ┌──────────┐    ┌──────────┐
 │ Station 1│───►│ Station 2│───►│ Station 3│
 │   Cut    │    │   Bend   │    │   Weld   │
@@ -201,46 +201,46 @@ Each station = One procedure with one job
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║             📊 PROCEDURAL PROGRAMMING 📊                     ║
+║             PROCEDURAL PROGRAMMING                            ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  📦 Data: [grades list] ◄────┐                               ║
+║  Data: [grades list] ◄────┐                                   ║
 ║                               │                               ║
-║  ⚙️ Procedures:               │ (All procedures access        ║
-║  ┌──────────────┐            │  the same data)               ║
+║  Procedures:                  │ (All procedures access        ║
+║  ┌──────────────┐             │  the same data)               ║
 ║  │ displayGrades│────────────┤                               ║
-║  └──────────────┘            │                               ║
-║  ┌──────────────┐            │                               ║
+║  └──────────────┘             │                               ║
+║  ┌──────────────┐             │                               ║
 ║  │ calcAverage  │────────────┤                               ║
-║  └──────────────┘            │                               ║
-║  ┌──────────────┐            │                               ║
+║  └──────────────┘             │                               ║
+║  ┌──────────────┐             │                               ║
 ║  │ findHighest  │────────────┘                               ║
-║  └──────────────┘                                            ║
+║  └──────────────┘                                             ║
 ║                                                               ║
-║  🎯 Separation: Data and functions are separate              ║
-║  📊 Structure: Top-down design                               ║
+║  Separation: Data and functions are separate                  ║
+║  Structure: Top-down design                                   ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 Compare with:
 
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏛️ OBJECT-ORIENTED 🏛️                         ║
+║              OBJECT-ORIENTED                                  ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  ┌────────────────────────────┐                              ║
-║  │  📚 GradeBook (Object)     │                              ║
-║  ├────────────────────────────┤                              ║
-║  │ 📦 Data:                   │                              ║
+║  ┌────────────────────────────┐                               ║
+║  │  GradeBook (Object)        │                              ║
+║  ├────────────────────────────┤                               ║
+║  │ Data:                      │                              ║
 ║  │  • grades: List<int>       │                              ║
-║  ├────────────────────────────┤                              ║
-║  │ ⚙️ Methods:                │                              ║
+║  ├────────────────────────────┤                               ║
+║  │ Methods:                   │                              ║
 ║  │  • display()               │                              ║
 ║  │  • calcAverage()           │                              ║
 ║  │  • findHighest()           │                              ║
-║  └────────────────────────────┘                              ║
+║  └────────────────────────────┘                               ║
 ║                                                               ║
-║  🎯 Encapsulation: Data and methods bundled together         ║
-║  📦 Structure: Object-based design                           ║
+║  Encapsulation: Data and methods bundled together             ║
+║  Structure: Object-based design                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
