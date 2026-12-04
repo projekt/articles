@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 3
 reading_time: "5 minutes"
-canonical_url: "https://projekt.github.io/articles/03_oop.html"
+canonical_url: "https://projekt.github.io/articles/03_oop/"
 ---
 
 # Programming Paradigms Series - Article 3: Object-Oriented Programming (OOP)
@@ -116,93 +116,93 @@ void main() {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏛️ OOP CLASS HIERARCHY 🏛️                      ║
+║              OOP CLASS HIERARCHY                              ║
 ╚═══════════════════════════════════════════════════════════════╝
 
                     ┌─────────────────────────┐
-                    │    🚗 Vehicle           │
+                    │    Vehicle              │
                     │  (Parent/Base Class)    │
                     ╞═════════════════════════╡
-                    │ 📦 PROPERTIES:          │
+                    │ PROPERTIES:             │
                     │   • brand: String       │
                     │   • speed: int          │
                     ╞═════════════════════════╡
-                    │ ⚙️ METHODS:             │
+                    │ METHODS:                │
                     │   • move(): void        │
                     │   • stop(): void        │
                     └───────────┬─────────────┘
                                 │
                     ┌───────────┴───────────┐
-                    │    🔗 INHERITANCE     │
-                    │      (extends)        │
+                    │    INHERITANCE          │
+                    │      (extends)          │
                     └───────────┬───────────┘
                                 │
                 ┌───────────────┴───────────────┐
                 │                               │
         ┌───────▼──────────┐          ┌────────▼─────────┐
-        │   🚙 Car         │          │  🏍️ Motorcycle   │
+        │   Car            │          │  Motorcycle      │
         │  (Child Class)   │          │  (Child Class)   │
         ╞══════════════════╡          ╞══════════════════╡
-        │ 📦 PROPERTIES:   │          │ 📦 PROPERTIES:   │
+        │ PROPERTIES:      │          │ PROPERTIES:      │
         │  • numberOfDoors │          │  • hasSidecar    │
         ╞══════════════════╡          ╞══════════════════╡
-        │ ⚙️ METHODS:      │          │ ⚙️ METHODS:      │
-        │  • move() ✨     │          │  • move() ✨     │
+        │ METHODS:         │          │ METHODS:         │
+        │  • move()        │          │  • move()        │
         │  • honk()        │          └──────────────────┘
         └──────────────────┘
 
-   ✨ = Polymorphism: Same method name, different implementation
+   = Polymorphism: Same method name, different implementation
 ```
 
 ## OOP Core Principles
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                🎯 OOP FOUR PILLARS 🎯                        ║
+║                OOP FOUR PILLARS                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 1️⃣ ENCAPSULATION 📦   ┃
+┃ 1. ENCAPSULATION       ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
    ┌─────────────────────┐
-   │   ┌─────────────┐   │  Bundle data and methods
-   │   │ 🔒 Private  │   │  Hide internal details
+│   ┌─────────────┐      │  Bundle data and methods
+   │   │ Private     │   │  Hide internal details
    │   │    Data     │   │  Show only what's needed
-   │   └──────┬──────┘   │
+│   └──────┬──────┘      │
    │          │          │
-   │   ┌──────▼──────┐   │
-   │   │ 🔓 Public   │   │
+│   ┌──────▼──────┐      │
+   │   │ Public      │   │
    │   │   Methods   │   │  ← External access point
-   │   └─────────────┘   │
+│   └─────────────┘      │
    └─────────────────────┘
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 2️⃣ INHERITANCE 🧬      ┃
+┃ 2. INHERITANCE         ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-        👨 Parent Class
+        Parent Class
         ↓ (DNA passed down)
-        ├──► 👦 Child 1 (inherits properties)
+        ├──► Child 1 (inherits properties)
         │
-        └──► 👧 Child 2 (inherits properties)
+        └──► Child 2 (inherits properties)
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 3️⃣ POLYMORPHISM 🎭     ┃
+┃ 3. POLYMORPHISM        ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
    Same Interface → Different Implementations
 
    vehicle.move()
-        ├─► Car.move()        → 🚗 "Driving..."
-        └─► Motorcycle.move() → 🏍️ "Riding..."
+        ├─► Car.move()        → "Driving..."
+        └─► Motorcycle.move() → "Riding..."
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 4️⃣ ABSTRACTION 🎨      ┃
+┃ 4. ABSTRACTION         ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-   User sees:  drive() 🚗
+   User sees:  drive()
               ↓ (Simple interface)
-   Hidden:    ⚙️ Engine
-              🔧 Transmission
-              ⛽ Fuel injection
-              🔩 Internal mechanics
+   Hidden:    Engine
+              Transmission
+              Fuel injection
+              Internal mechanics
 ```
 
 Object-Oriented Programming excels at modeling complex systems with many interrelated components. By organizing code around objects that represent real-world entities, OOP makes large codebases more maintainable, reusable, and easier to understand.

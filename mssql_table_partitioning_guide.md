@@ -5,7 +5,7 @@ keywords: "SQL Server, MSSQL, table partitioning, partition function, partition 
 author: "Srđan Ljuština"
 date: "2024-11-27"
 reading_time: "30 minutes"
-canonical_url: "https://projekt.github.io/articles/mssql_table_partitioning_guide.html"
+canonical_url: "https://projekt.github.io/articles/mssql_table_partitioning_guide/"
 ---
 
 # Mastering SQL Server Table Partitioning: Scaling Databases for Performance

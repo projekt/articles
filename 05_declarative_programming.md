@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 5
 reading_time: "6 minutes"
-canonical_url: "https://projekt.github.io/articles/05_declarative_programming.html"
+canonical_url: "https://projekt.github.io/articles/05_declarative_programming/"
 ---
 
 # Programming Paradigms Series - Article 5: Declarative Programming
@@ -51,7 +51,7 @@ You declare what you want; the chef handles the how.
 ```dart
 void main() {
   List<Map<String, dynamic>> users = [
-    {'name': 'Alice', 'age': 25, 'country': 'USA'},
+    {'name': 'Alice', 'age': 28, 'country': 'USA'},
     {'name': 'Bob', 'age': 30, 'country': 'UK'},
     {'name': 'Charlie', 'age': 22, 'country': 'USA'},
     {'name': 'Diana', 'age': 28, 'country': 'Canada'},
@@ -64,6 +64,7 @@ void main() {
       .toList();
 
   print('Users over 25 in USA: $usersOver25InUSA');
+  // [{name: Alice, age: 28, country: USA}]
 
   // Compare with imperative approach
   List<Map<String, dynamic>> result = [];
@@ -103,33 +104,33 @@ class UserProfile extends StatelessWidget {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║           💡 IMPERATIVE (How to do it) 💡                    ║
+║           IMPERATIVE (How to do it)                           ║
 ╠═══════════════════════════════════════════════════════════════╣
-║  "Tell me HOW to make coffee step by step" ☕                ║
+║  "Tell me HOW to make coffee step by step"                    ║
 ║                                                               ║
-║  1. 🥤 Get a cup                                              ║
-║  2. ☕ Put coffee grounds in filter                           ║
-║  3. 💧 Add water to machine                                   ║
-║  4. 🔌 Turn on machine                                        ║
-║  5. ⏰ Wait for brewing                                       ║
-║  6. 🫗 Pour into cup                                          ║
+║  1. Get a cup                                                 ║
+║  2. Put coffee grounds in filter                              ║
+║  3. Add water to machine                                      ║
+║  4. Turn on machine                                           ║
+║  5. Wait for brewing                                          ║
+║  6. Pour into cup                                             ║
 ║                                                               ║
-║  🎯 Focus: Explicit control flow and state changes            ║
-║  📝 You specify: Every single step                            ║
-║  ⚙️ Control: High (you manage everything)                     ║
+║  Focus: Explicit control flow and state changes               ║
+║  You specify: Every single step                               ║
+║  Control: High (you manage everything)                        ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║          📋 DECLARATIVE (What you want) 📋                   ║
+║          DECLARATIVE (What you want)                          ║
 ╠═══════════════════════════════════════════════════════════════╣
-║  "I want a cup of coffee" ☕                                  ║
+║  "I want a cup of coffee"                                     ║
 ║                                                               ║
-║  Result: You get coffee ☕✨                                   ║
+║  Result: You get coffee                                       ║
 ║  (Implementation details are abstracted away)                 ║
 ║                                                               ║
-║  🎯 Focus: Desired outcome, not the process                   ║
-║  📝 You specify: What you want (the result)                   ║
-║  ⚙️ Control: Low (system handles the "how")                   ║
+║  Focus: Desired outcome, not the process                      ║
+║  You specify: What you want (the result)                      ║
+║  Control: Low (system handles the "how")                      ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
@@ -137,54 +138,54 @@ class UserProfile extends StatelessWidget {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                    💡 IMPERATIVE CODE 💡                     ║
+║                    IMPERATIVE CODE                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────┐
-│ List result = [];                         │  📝 Create empty list
-│ for (user in users) {                     │  🔄 Manual iteration
-│   if (user.age > 25 &&                    │  ❓ Explicit conditions
+│ List result = [];                         │  Create empty list
+│ for (user in users) {                     │  Manual iteration
+│   if (user.age > 25 &&                    │  Explicit conditions
 │       user.country == 'USA') {            │
-│     result.add(user);                     │  ➕ Manual addition
+│     result.add(user);                     │  Manual addition
 │   }                                       │
 │ }                                         │
 │                                           │
-│ ⚙️ Manual iteration, explicit conditions   │
-│ 📊 ~7 lines of code                       │
-│ 🎯 You control: Loop, conditions, updates │
+│ Manual iteration, explicit conditions     │
+│ ~7 lines of code                          │
+│ You control: Loop, conditions, updates    │
 └───────────────────────────────────────────┘
               │
               ▼
-     🔧 Steps clearly defined
-     🎮 Full control over process
+     Steps clearly defined
+     Full control over process
 
 ╔═══════════════════════════════════════════════════════════════╗
-║                   📋 DECLARATIVE CODE 📋                     ║
+║                   DECLARATIVE CODE                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────┐
-│ users                                     │  📦 Start with data
-│   .where(age > 25)                        │  🔍 Filter by age
-│   .where(country == 'USA')                │  🔍 Filter by country
+│ users                                     │  Start with data
+│   .where(age > 25)                        │  Filter by age
+│   .where(country == 'USA')                │  Filter by country
 │                                           │
-│ 🎨 Describe the criteria, not the process │
-│ 📊 ~2 lines of code                       │
-│ 🎯 System handles: How to iterate/filter  │
+│ Describe the criteria, not the process    │
+│ ~2 lines of code                          │
+│ System handles: How to iterate/filter     │
 └───────────────────────────────────────────┘
               │
               ▼
-     ✨ What we want, not how
-     🎪 System handles implementation
+     What we want, not how
+     System handles implementation
 ```
 
 ## Real-World Examples
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║         🌍 DECLARATIVE EXAMPLES IN DAILY LIFE 🌍             ║
+║         DECLARATIVE EXAMPLES IN DAILY LIFE                    ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-📝 HTML:
+HTML:
 ┌─────────────────────────────────────┐
 │ <button>Click Me</button>           │
 │                                     │
@@ -192,7 +193,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to draw it                │
 └─────────────────────────────────────┘
 
-🗄️ SQL:
+ SQL:
 ┌─────────────────────────────────────┐
 │ SELECT * FROM users WHERE age > 25  │
 │                                     │
@@ -200,7 +201,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to retrieve it            │
 └─────────────────────────────────────┘
 
-🎨 CSS:
+CSS:
 ┌─────────────────────────────────────┐
 │ .button { color: blue; }            │
 │                                     │
@@ -208,7 +209,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to apply it               │
 └─────────────────────────────────────┘
 
-📱 React/Flutter:
+React/Flutter:
 ┌─────────────────────────────────────┐
 │ Widget build() {                    │
 │   return Text('Hello');             │
@@ -218,15 +219,15 @@ class UserProfile extends StatelessWidget {
 │   Not how to render it              │
 └─────────────────────────────────────┘
 
-🍕 Restaurant Analogy:
+Restaurant Analogy:
 ┌─────────────────────────────────────┐
 │ DECLARATIVE:                        │
-│ "I want a pepperoni pizza" 🍕       │
+│ "I want a pepperoni pizza"          │
 │                                     │
 │ IMPERATIVE:                         │
 │ "Take dough, roll it flat, spread   │
 │  sauce, add cheese, add pepperoni,  │
-│  bake at 450°F for 12 minutes" 🍕  │
+│  bake at 450°F for 12 minutes"      │
 └─────────────────────────────────────┘
 ```
 

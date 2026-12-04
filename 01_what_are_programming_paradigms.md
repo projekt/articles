@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 1
 reading_time: "4 minutes"
-canonical_url: "https://projekt.github.io/articles/01_what_are_programming_paradigms.html"
+canonical_url: "https://projekt.github.io/articles/01_what_are_programming_paradigms/"
 ---
 
 # Programming Paradigms Series - Article 1: What Are Programming Paradigms?
@@ -45,29 +45,28 @@ A programming paradigm is a style or methodology for structuring and organizing 
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║          🎯 PROGRAMMING PARADIGMS UNIVERSE 🎯            ║
+║               PROGRAMMING PARADIGMS FAMILY                ║
 ╚═══════════════════════════════════════════════════════════╝
-                            │
-        ┌───────────────────┼───────────────────┐
-        │                   │                   │
-   ┌────▼────┐         ┌────▼────┐        ┌────▼────┐
-   │💡IMPERATIVE│       │  🏛️ OOP   │        │🧮FUNCTIONAL│
-   │  ═══════  │       │  ═══════  │        │  ═══════   │
-   │ Focus:    │       │ Focus:    │        │ Focus:     │
-   │   HOW     │       │ OBJECTS   │        │ FUNCTIONS  │
-   │ Tell me   │       │ Model     │        │ Transform  │
-   │ the steps │       │ entities  │        │ data       │
-   └────┬────┘         └────┬────┘        └─────────┘
-        │                   │
-   ┌────▼────┐         ┌────▼────┐
-   │📊PROCEDURAL│       │📋DECLARATIVE│
-   │  ═══════  │       │   ═══════   │
-   │ Focus:    │       │  Focus:     │
-   │PROCEDURES │       │   WHAT      │
-   │ Reusable  │       │ Describe    │
-   │ routines  │       │ the result  │
-   └─────────┘         └──────────┘
+                              │
+            ┌─────────────────┴─────────────────┐
+            │                                   │
+   ┌────────▼────────┐                 ┌────────▼────────┐
+   │   IMPERATIVE    │                 │   DECLARATIVE   │
+   │  Focus: HOW     │                 │  Focus: WHAT    │
+   │  Tell me the    │                 │  Describe the   │
+   │  steps          │                 │  result         │
+   └────────┬────────┘                 └────────┬────────┘
+            │                                   │
+     ┌──────┴──────┐                            │
+     │             │                            │
+┌────▼─────┐ ┌─────▼────┐               ┌───────▼───────┐
+│PROCEDURAL│ │   OOP    │               │  FUNCTIONAL   │
+│Reusable  │ │Model     │               │  Transform    │
+│routines  │ │entities  │               │  data         │
+└──────────┘ └──────────┘               └───────────────┘
 ```
+
+*Procedural and object-oriented programming are both imperative styles; functional programming is a declarative style. Modern languages like Dart mix all of them — which is exactly what [Article 7](07_summary.md) is about.*
 
 ## Key Characteristics
 
@@ -78,27 +77,27 @@ A programming paradigm is a style or methodology for structuring and organizing 
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║ IMPERATIVE ║    HOW     ║   Mutable   ║   Explicit   ║ Algorithms, ║
-║     💡     ║  (Steps)   ║    state    ║    steps     ║   scripts   ║
+║            ║  (Steps)   ║    state    ║    steps     ║   scripts   ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║    OOP     ║  OBJECTS   ║ Encapsulated║   Method     ║  Complex    ║
-║    🏛️     ║ (Entities) ║    state    ║    calls     ║  systems    ║
+║            ║ (Entities) ║    state    ║    calls     ║  systems    ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║ FUNCTIONAL ║ FUNCTIONS  ║  Immutable  ║   Function   ║    Data     ║
-║     🧮     ║(Transform) ║    data     ║ composition  ║ processing  ║
+║            ║(Transform) ║    data     ║ composition  ║ processing  ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║DECLARATIVE ║    WHAT    ║  Abstract   ║   Implicit   ║ UI, queries,║
-║     📋     ║  (Result)  ║             ║              ║   configs   ║
+║            ║  (Result)  ║             ║              ║   configs   ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║PROCEDURAL  ║ PROCEDURES ║   Shared    ║   Function   ║ Sequential  ║
-║     📊     ║ (Routines) ║    state    ║    calls     ║    tasks    ║
+║            ║ (Routines) ║    state    ║    calls     ║    tasks    ║
 ║            ║            ║             ║              ║             ║
 ╚════════════╩════════════╩═════════════╩══════════════╩═════════════╝
 ```

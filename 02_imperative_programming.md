@@ -7,7 +7,7 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 2
 reading_time: "4 minutes"
-canonical_url: "https://projekt.github.io/articles/02_imperative_programming.html"
+canonical_url: "https://projekt.github.io/articles/02_imperative_programming/"
 ---
 
 # Programming Paradigms Series - Article 2: Imperative Programming
@@ -76,14 +76,14 @@ In this example, we explicitly tell the computer to:
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║         🔄 IMPERATIVE EXECUTION FLOW 🔄                 ║
+║         IMPERATIVE EXECUTION FLOW                        ║
 ╚══════════════════════════════════════════════════════════╝
 
-                        START 🚀
+                        START
                           │
                           ▼
                 ┌─────────────────────┐
-                │  📋 INITIALIZE      │
+                │  INITIALIZE         │
                 │  ─────────────────  │
                 │  sum = 0            │
                 │  i = 0              │
@@ -92,14 +92,14 @@ In this example, we explicitly tell the computer to:
                            │
                            ▼
                     ┌──────────────┐
-              ┌─────┤ ❓ CONDITION │
+              ┌─────┤ CONDITION │
               │     │  i < length? │
               │     └──────┬───────┘
               │         YES│  │NO
               │            │  └─────────────┐
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ 🔢 CALCULATE │        │
+              │     │ CALCULATE    │        │
               │     │  ──────────  │        │
               │     │  square =    │        │
               │     │  numbers[i]² │        │
@@ -107,7 +107,7 @@ In this example, we explicitly tell the computer to:
               │            │                │
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ ➕ ADD       │        │
+              │     │ ADD          │        │
               │     │  ──────────  │        │
               │     │  sum = sum + │        │
               │     │     square   │        │
@@ -115,7 +115,7 @@ In this example, we explicitly tell the computer to:
               │            │                │
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ 🔄 INCREMENT │        │
+              │     │ INCREMENT    │        │
               │     │  ──────────  │        │
               │     │  i = i + 1   │        │
               │     └──────┬───────┘        │
@@ -125,16 +125,16 @@ In this example, we explicitly tell the computer to:
                            ┌───────────────┘
                            ▼
                     ┌──────────────┐
-                    │ 🖨️ OUTPUT   │
+                    │ OUTPUT       │
                     │  ──────────  │
                     │ Print result │
                     │  sum = 55    │
                     └──────────────┘
                            │
                            ▼
-                        END 🏁
+                        END
 
-Legend: 📋 Init | ❓ Decision | 🔢 Compute | ➕ Update | 🔄 Loop | 🖨️ Output
+Legend: Init | Decision | Compute | Update | Loop | Output
 ```
 
 Imperative programming gives you explicit control over the execution flow, making it ideal for algorithms and scripts where you need precise control over how operations are performed. The trade-off is that you must specify every detail of the process, which can make code more verbose compared to other paradigms.

@@ -5,7 +5,7 @@ keywords: "programming paradigms, Dart programming, imperative OOP functional de
 author: "Srđan Ljuština"
 date: "2024-11-26"
 reading_time: "40 minutes"
-canonical_url: "https://projekt.github.io/articles/programming_paradigms_article.html"
+canonical_url: "https://projekt.github.io/articles/programming_paradigms_article/"
 ---
 
 # Programming Paradigms: A Comprehensive Guide with Dart Examples
@@ -87,29 +87,28 @@ A programming paradigm is a style or methodology for structuring and organizing 
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║          🎯 PROGRAMMING PARADIGMS UNIVERSE 🎯            ║
+║               PROGRAMMING PARADIGMS FAMILY                ║
 ╚═══════════════════════════════════════════════════════════╝
-                            │
-        ┌───────────────────┼───────────────────┐
-        │                   │                   │
-   ┌────▼────┐         ┌────▼────┐        ┌────▼────┐
-   │💡IMPERATIVE│       │  🏛️ OOP   │        │🧮FUNCTIONAL│
-   │  ═══════  │       │  ═══════  │        │  ═══════   │
-   │ Focus:    │       │ Focus:    │        │ Focus:     │
-   │   HOW     │       │ OBJECTS   │        │ FUNCTIONS  │
-   │ Tell me   │       │ Model     │        │ Transform  │
-   │ the steps │       │ entities  │        │ data       │
-   └────┬────┘         └────┬────┘        └─────────┘
-        │                   │
-   ┌────▼────┐         ┌────▼────┐
-   │📊PROCEDURAL│       │📋DECLARATIVE│
-   │  ═══════  │       │   ═══════   │
-   │ Focus:    │       │  Focus:     │
-   │PROCEDURES │       │   WHAT      │
-   │ Reusable  │       │ Describe    │
-   │ routines  │       │ the result  │
-   └─────────┘         └──────────┘
+                              │
+            ┌─────────────────┴─────────────────┐
+            │                                   │
+   ┌────────▼────────┐                 ┌────────▼────────┐
+   │   IMPERATIVE    │                 │   DECLARATIVE   │
+   │  Focus: HOW     │                 │  Focus: WHAT    │
+   │  Tell me the    │                 │  Describe the   │
+   │  steps          │                 │  result         │
+   └────────┬────────┘                 └────────┬────────┘
+            │                                   │
+     ┌──────┴──────┐                            │
+     │             │                            │
+┌────▼─────┐ ┌─────▼────┐               ┌───────▼───────┐
+│PROCEDURAL│ │   OOP    │               │  FUNCTIONAL   │
+│Reusable  │ │Model     │               │  Transform    │
+│routines  │ │entities  │               │  data         │
+└──────────┘ └──────────┘               └───────────────┘
 ```
+
+*Procedural and object-oriented programming are both imperative styles; functional programming is a declarative style. Modern languages like Dart mix all of them — as the summary at the end of this guide shows.*
 
 **Key Characteristics:**
 
@@ -120,27 +119,27 @@ A programming paradigm is a style or methodology for structuring and organizing 
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║ IMPERATIVE ║    HOW     ║   Mutable   ║   Explicit   ║ Algorithms, ║
-║     💡     ║  (Steps)   ║    state    ║    steps     ║   scripts   ║
+║            ║  (Steps)   ║    state    ║    steps     ║   scripts   ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║    OOP     ║  OBJECTS   ║ Encapsulated║   Method     ║  Complex    ║
-║    🏛️     ║ (Entities) ║    state    ║    calls     ║  systems    ║
+║            ║ (Entities) ║    state    ║    calls     ║  systems    ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║ FUNCTIONAL ║ FUNCTIONS  ║  Immutable  ║   Function   ║    Data     ║
-║     🧮     ║(Transform) ║    data     ║ composition  ║ processing  ║
+║            ║(Transform) ║    data     ║ composition  ║ processing  ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║DECLARATIVE ║    WHAT    ║  Abstract   ║   Implicit   ║ UI, queries,║
-║     📋     ║  (Result)  ║             ║              ║   configs   ║
+║            ║  (Result)  ║             ║              ║   configs   ║
 ║            ║            ║             ║              ║             ║
 ╠════════════╬════════════╬═════════════╬══════════════╬═════════════╣
 ║            ║            ║             ║              ║             ║
 ║PROCEDURAL  ║ PROCEDURES ║   Shared    ║   Function   ║ Sequential  ║
-║     📊     ║ (Routines) ║    state    ║    calls     ║    tasks    ║
+║            ║ (Routines) ║    state    ║    calls     ║    tasks    ║
 ║            ║            ║             ║              ║             ║
 ╚════════════╩════════════╩═════════════╩══════════════╩═════════════╝
 ```
@@ -190,14 +189,14 @@ In this example, we explicitly tell the computer to:
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║         🔄 IMPERATIVE EXECUTION FLOW 🔄                 ║
+║         IMPERATIVE EXECUTION FLOW                        ║
 ╚══════════════════════════════════════════════════════════╝
 
-                        START 🚀
+                        START
                           │
                           ▼
                 ┌─────────────────────┐
-                │  📋 INITIALIZE      │
+                │  INITIALIZE         │
                 │  ─────────────────  │
                 │  sum = 0            │
                 │  i = 0              │
@@ -206,14 +205,14 @@ In this example, we explicitly tell the computer to:
                            │
                            ▼
                     ┌──────────────┐
-              ┌─────┤ ❓ CONDITION │
+              ┌─────┤ CONDITION │
               │     │  i < length? │
               │     └──────┬───────┘
               │         YES│  │NO
               │            │  └─────────────┐
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ 🔢 CALCULATE │        │
+              │     │ CALCULATE    │        │
               │     │  ──────────  │        │
               │     │  square =    │        │
               │     │  numbers[i]² │        │
@@ -221,7 +220,7 @@ In this example, we explicitly tell the computer to:
               │            │                │
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ ➕ ADD       │        │
+              │     │ ADD          │        │
               │     │  ──────────  │        │
               │     │  sum = sum + │        │
               │     │     square   │        │
@@ -229,7 +228,7 @@ In this example, we explicitly tell the computer to:
               │            │                │
               │            ▼                │
               │     ┌──────────────┐        │
-              │     │ 🔄 INCREMENT │        │
+              │     │ INCREMENT    │        │
               │     │  ──────────  │        │
               │     │  i = i + 1   │        │
               │     └──────┬───────┘        │
@@ -239,16 +238,16 @@ In this example, we explicitly tell the computer to:
                            ┌───────────────┘
                            ▼
                     ┌──────────────┐
-                    │ 🖨️ OUTPUT   │
+                    │ OUTPUT       │
                     │  ──────────  │
                     │ Print result │
                     │  sum = 55    │
                     └──────────────┘
                            │
                            ▼
-                        END 🏁
+                        END
 
-Legend: 📋 Init | ❓ Decision | 🔢 Compute | ➕ Update | 🔄 Loop | 🖨️ Output
+Legend: Init | Decision | Compute | Update | Loop | Output
 ```
 
 ## 2. Object-Oriented Programming (OOP)
@@ -335,93 +334,93 @@ void main() {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏛️ OOP CLASS HIERARCHY 🏛️                      ║
+║              OOP CLASS HIERARCHY                              ║
 ╚═══════════════════════════════════════════════════════════════╝
 
                     ┌─────────────────────────┐
-                    │    🚗 Vehicle           │
+                    │    Vehicle              │
                     │  (Parent/Base Class)    │
                     ╞═════════════════════════╡
-                    │ 📦 PROPERTIES:          │
+                    │ PROPERTIES:             │
                     │   • brand: String       │
                     │   • speed: int          │
                     ╞═════════════════════════╡
-                    │ ⚙️ METHODS:             │
+                    │ METHODS:                │
                     │   • move(): void        │
                     │   • stop(): void        │
                     └───────────┬─────────────┘
                                 │
                     ┌───────────┴───────────┐
-                    │    🔗 INHERITANCE     │
-                    │      (extends)        │
+                    │    INHERITANCE          │
+                    │      (extends)          │
                     └───────────┬───────────┘
                                 │
                 ┌───────────────┴───────────────┐
                 │                               │
         ┌───────▼──────────┐          ┌────────▼─────────┐
-        │   🚙 Car         │          │  🏍️ Motorcycle   │
+        │   Car            │          │  Motorcycle      │
         │  (Child Class)   │          │  (Child Class)   │
         ╞══════════════════╡          ╞══════════════════╡
-        │ 📦 PROPERTIES:   │          │ 📦 PROPERTIES:   │
+        │ PROPERTIES:      │          │ PROPERTIES:      │
         │  • numberOfDoors │          │  • hasSidecar    │
         ╞══════════════════╡          ╞══════════════════╡
-        │ ⚙️ METHODS:      │          │ ⚙️ METHODS:      │
-        │  • move() ✨     │          │  • move() ✨     │
+        │ METHODS:         │          │ METHODS:         │
+        │  • move()        │          │  • move()        │
         │  • honk()        │          └──────────────────┘
         └──────────────────┘
-        
-   ✨ = Polymorphism: Same method name, different implementation
+
+   = Polymorphism: Same method name, different implementation
 ```
 
 **OOP Core Principles Illustrated:**
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                🎯 OOP FOUR PILLARS 🎯                        ║
+║                OOP FOUR PILLARS                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 1️⃣ ENCAPSULATION 📦   ┃
+┃ 1. ENCAPSULATION       ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
    ┌─────────────────────┐
-   │   ┌─────────────┐   │  Bundle data and methods
-   │   │ 🔒 Private  │   │  Hide internal details
+│   ┌─────────────┐      │  Bundle data and methods
+   │   │ Private     │   │  Hide internal details
    │   │    Data     │   │  Show only what's needed
-   │   └──────┬──────┘   │
+│   └──────┬──────┘      │
    │          │          │
-   │   ┌──────▼──────┐   │
-   │   │ 🔓 Public   │   │
+│   ┌──────▼──────┐      │
+   │   │ Public      │   │
    │   │   Methods   │   │  ← External access point
-   │   └─────────────┘   │
+│   └─────────────┘      │
    └─────────────────────┘
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 2️⃣ INHERITANCE 🧬      ┃
+┃ 2. INHERITANCE         ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-        👨 Parent Class
+        Parent Class
         ↓ (DNA passed down)
-        ├──► 👦 Child 1 (inherits properties)
+        ├──► Child 1 (inherits properties)
         │
-        └──► 👧 Child 2 (inherits properties)
+        └──► Child 2 (inherits properties)
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 3️⃣ POLYMORPHISM 🎭     ┃
+┃ 3. POLYMORPHISM        ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
    Same Interface → Different Implementations
-   
+
    vehicle.move()
-        ├─► Car.move()        → 🚗 "Driving..."
-        └─► Motorcycle.move() → 🏍️ "Riding..."
+        ├─► Car.move()        → "Driving..."
+        └─► Motorcycle.move() → "Riding..."
 
 ┏━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ 4️⃣ ABSTRACTION 🎨      ┃
+┃ 4. ABSTRACTION         ┃
 ┗━━━━━━━━━━━━━━━━━━━━━━━━┛
-   User sees:  drive() 🚗
+   User sees:  drive()
               ↓ (Simple interface)
-   Hidden:    ⚙️ Engine
-              🔧 Transmission
-              ⛽ Fuel injection
-              🔩 Internal mechanics
+   Hidden:    Engine
+              Transmission
+              Fuel injection
+              Internal mechanics
 ```
 
 ## 3. Functional Programming
@@ -448,6 +447,7 @@ void main() {
   int sum = numbers
       .map((n) => n * n)           // Transform each number to its square
       .reduce((a, b) => a + b);    // Combine all squares into sum
+  // Note: reduce() throws on an empty list – use .fold(0, (a, b) => a + b) when the list may be empty
   
   print('Sum of squares: $sum');   // Output: 55
   
@@ -470,6 +470,8 @@ void main() {
   
   print('Original: $originalList');  // [1, 2, 3] - unchanged
   print('New: $newList');            // [1, 2, 3, 4]
+  // Note: `final` only prevents reassignment – the list itself can still be changed.
+  // For a truly immutable list use a const list or List.unmodifiable(...).
 }
 
 // Pure function - no side effects
@@ -488,15 +490,15 @@ void incrementCounter() {
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║         🧮 FUNCTIONAL TRANSFORMATION PIPELINE 🧮         ║
+║         FUNCTIONAL TRANSFORMATION PIPELINE                ║
 ╚═══════════════════════════════════════════════════════════╝
 
-Input Data: [1, 2, 3, 4, 5] 📥
+Input Data: [1, 2, 3, 4, 5]
      │
      │ map(n => n²)
      ▼
 ┌─────────────────────┐
-│  🔄 TRANSFORM       │
+│  TRANSFORM          │
 │  ───────────────    │
 │  [1, 4, 9, 16, 25]  │  ← Each element squared
 └──────────┬──────────┘
@@ -504,7 +506,7 @@ Input Data: [1, 2, 3, 4, 5] 📥
            │ reduce((a, b) => a + b)
            ▼
 ┌─────────────────────┐
-│  ➕ AGGREGATE       │
+│  AGGREGATE          │
 │  ───────────────    │
 │  1 + 4 = 5          │
 │  5 + 9 = 14         │
@@ -513,48 +515,48 @@ Input Data: [1, 2, 3, 4, 5] 📥
 └──────────┬──────────┘
            │
            ▼
-    Result: 55 ✨ 📤
+    Result: 55
 
-🎯 Pure functions → Predictable results → No side effects
+Pure functions → Predictable results → No side effects
 ```
 
 **Pure vs Impure Functions:**
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                  ✅ PURE FUNCTION ✅                         ║
+║                  PURE FUNCTION                                ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
 ║  int add(int a, int b) {                                      ║
-║    return a + b;     // Same input → Same output ✓           ║
-║  }                   // No side effects ✓                    ║
+║    return a + b;     // Same input → Same output ✓            ║
+║  }                   // No side effects ✓                     ║
 ║                                                               ║
-║  📊 Properties:                                               ║
-║  ✓ Deterministic (100% predictable)                          ║
-║  ✓ No side effects (doesn't change external state)           ║
-║  ✓ Easy to test (input → output, that's it!)                ║
-║  ✓ Can be cached (memoization works perfectly)               ║
-║  ✓ Thread-safe (parallel execution friendly)                 ║
+║  Properties:                                                  ║
+║  ✓ Deterministic (100% predictable)                           ║
+║  ✓ No side effects (doesn't change external state)            ║
+║  ✓ Easy to test (input → output, that's it!)                  ║
+║  ✓ Can be cached (memoization works perfectly)                ║
+║  ✓ Thread-safe (parallel execution friendly)                  ║
 ║                                                               ║
 ║  Example: add(2, 3) ALWAYS returns 5                          ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║                  ❌ IMPURE FUNCTION ❌                        ║
+║                  IMPURE FUNCTION                              ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
 ║  int counter = 0;                                             ║
 ║  void increment() {                                           ║
-║    counter++;        // Modifies external state ✗            ║
-║    print(counter);   // Has side effect (I/O) ✗             ║
+║    counter++;        // Modifies external state ✗             ║
+║    print(counter);   // Has side effect (I/O) ✗               ║
 ║  }                                                            ║
 ║                                                               ║
-║  ⚠️ Issues:                                                   ║
-║  ✗ Unpredictable results (depends on external state)         ║
-║  ✗ Hard to test (need to set up external state)             ║
-║  ✗ Can cause bugs in concurrent code (race conditions)       ║
-║  ✗ Difficult to reason about (hidden dependencies)           ║
-║  ✗ Cannot be safely cached                                   ║
+║  Issues:                                                      ║
+║  ✗ Unpredictable results (depends on external state)          ║
+║  ✗ Hard to test (need to set up external state)               ║
+║  ✗ Can cause bugs in concurrent code (race conditions)        ║
+║  ✗ Difficult to reason about (hidden dependencies)            ║
+║  ✗ Cannot be safely cached                                    ║
 ║                                                               ║
 ║  Example: increment() returns different values each time      ║
 ╚═══════════════════════════════════════════════════════════════╝
@@ -564,10 +566,10 @@ Input Data: [1, 2, 3, 4, 5] 📥
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║           🔄 MUTABLE vs 🔒 IMMUTABLE 🔒                      ║
+║           MUTABLE vs IMMUTABLE                                ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-🔴 Mutable Approach (Imperative):
+Mutable Approach (Imperative):
 ┌──────────────────┐
 │ List: [1, 2, 3]  │ ← Original object
 │ Memory: 0x1000   │
@@ -575,15 +577,15 @@ Input Data: [1, 2, 3, 4, 5] 📥
          │ .add(4)  ← Modifies in place
          ▼
 ┌──────────────────┐
-│ List: [1,2,3,4]  │ ← Same object, changed! ⚠️
+│ List: [1,2,3,4]  │ ← Same object, changed!
 │ Memory: 0x1000   │ ← Same memory address
 └──────────────────┘
 
-⚠️ Problem: Other references are affected!
+ Problem: Other references are affected!
    If someone else had a reference to this list,
    they'll see the change unexpectedly.
 
-🟢 Immutable Approach (Functional):
+Immutable Approach (Functional):
 ┌──────────────────┐
 │ List: [1, 2, 3]  │ ─────────► Still [1, 2, 3] ✓
 │ Memory: 0x1000   │            Original unchanged!
@@ -595,7 +597,7 @@ Input Data: [1, 2, 3, 4, 5] 📥
 │ Memory: 0x2000   │ ← Different memory address
 └──────────────────┘
 
-✅ Benefit: Predictable, safe, no surprises!
+Benefit: Predictable, safe, no surprises!
    Original data is preserved, easier to reason about.
 ```
 
@@ -603,19 +605,19 @@ Input Data: [1, 2, 3, 4, 5] 📥
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║            🎯 HIGHER-ORDER FUNCTIONS 🎯                      ║
+║            HIGHER-ORDER FUNCTIONS                             ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 A Higher-Order Function is a function that:
-  1️⃣ Takes functions as parameters, OR
-  2️⃣ Returns a function as a result
+  1. Takes functions as parameters, OR
+  2. Returns a function as a result
 
 ┌─────────────────────────────────────────────────────────┐
-│         Higher-Order Function Example                   │
+│         Higher-Order Function Example                    │
 │                                                          │
 │  applyOperation(numbers, operation)                      │
 │         │              │                                 │
-│    📦 Data         🔧 Function                           │
+│    Data         Function                                 │
 │    to process      to apply                              │
 └─────────┬───────────────┬──────────────────────────────┘
           │               │
@@ -626,12 +628,12 @@ A Higher-Order Function is a function that:
                   │
                   ▼
           ┌───────────────┐
-          │  🔄 Apply to  │
+          │  Apply to     │
           │  all elements │
           └───────┬───────┘
                   │
                   ▼
-         [2, 4, 6, 8, 10] ✨
+         [2, 4, 6, 8, 10]
 
 Benefits:
 ✓ Code reusability (same function, different operations)
@@ -663,7 +665,7 @@ You declare what you want; the chef handles the how.
 ```dart
 void main() {
   List<Map<String, dynamic>> users = [
-    {'name': 'Alice', 'age': 25, 'country': 'USA'},
+    {'name': 'Alice', 'age': 28, 'country': 'USA'},
     {'name': 'Bob', 'age': 30, 'country': 'UK'},
     {'name': 'Charlie', 'age': 22, 'country': 'USA'},
     {'name': 'Diana', 'age': 28, 'country': 'Canada'},
@@ -676,6 +678,7 @@ void main() {
       .toList();
   
   print('Users over 25 in USA: $usersOver25InUSA');
+  // [{name: Alice, age: 28, country: USA}]
   
   // Compare with imperative approach
   List<Map<String, dynamic>> result = [];
@@ -715,33 +718,33 @@ class UserProfile extends StatelessWidget {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║           💡 IMPERATIVE (How to do it) 💡                    ║
+║           IMPERATIVE (How to do it)                           ║
 ╠═══════════════════════════════════════════════════════════════╣
-║  "Tell me HOW to make coffee step by step" ☕                ║
+║  "Tell me HOW to make coffee step by step"                    ║
 ║                                                               ║
-║  1. 🥤 Get a cup                                              ║
-║  2. ☕ Put coffee grounds in filter                           ║
-║  3. 💧 Add water to machine                                   ║
-║  4. 🔌 Turn on machine                                        ║
-║  5. ⏰ Wait for brewing                                       ║
-║  6. 🫗 Pour into cup                                          ║
+║  1. Get a cup                                                 ║
+║  2. Put coffee grounds in filter                              ║
+║  3. Add water to machine                                      ║
+║  4. Turn on machine                                           ║
+║  5. Wait for brewing                                          ║
+║  6. Pour into cup                                             ║
 ║                                                               ║
-║  🎯 Focus: Explicit control flow and state changes            ║
-║  📝 You specify: Every single step                            ║
-║  ⚙️ Control: High (you manage everything)                     ║
+║  Focus: Explicit control flow and state changes               ║
+║  You specify: Every single step                               ║
+║  Control: High (you manage everything)                        ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║          📋 DECLARATIVE (What you want) 📋                   ║
+║          DECLARATIVE (What you want)                          ║
 ╠═══════════════════════════════════════════════════════════════╣
-║  "I want a cup of coffee" ☕                                  ║
+║  "I want a cup of coffee"                                     ║
 ║                                                               ║
-║  Result: You get coffee ☕✨                                   ║
+║  Result: You get coffee                                       ║
 ║  (Implementation details are abstracted away)                 ║
 ║                                                               ║
-║  🎯 Focus: Desired outcome, not the process                   ║
-║  📝 You specify: What you want (the result)                   ║
-║  ⚙️ Control: Low (system handles the "how")                   ║
+║  Focus: Desired outcome, not the process                      ║
+║  You specify: What you want (the result)                      ║
+║  Control: Low (system handles the "how")                      ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
@@ -749,54 +752,54 @@ class UserProfile extends StatelessWidget {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║                    💡 IMPERATIVE CODE 💡                     ║
+║                    IMPERATIVE CODE                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────┐
-│ List result = [];                         │  📝 Create empty list
-│ for (user in users) {                     │  🔄 Manual iteration
-│   if (user.age > 25 &&                    │  ❓ Explicit conditions
-│       user.country == 'USA') {            │  
-│     result.add(user);                     │  ➕ Manual addition
+│ List result = [];                         │  Create empty list
+│ for (user in users) {                     │  Manual iteration
+│   if (user.age > 25 &&                    │  Explicit conditions
+│       user.country == 'USA') {            │
+│     result.add(user);                     │  Manual addition
 │   }                                       │
 │ }                                         │
 │                                           │
-│ ⚙️ Manual iteration, explicit conditions   │
-│ 📊 ~7 lines of code                       │
-│ 🎯 You control: Loop, conditions, updates │
+│ Manual iteration, explicit conditions     │
+│ ~7 lines of code                          │
+│ You control: Loop, conditions, updates    │
 └───────────────────────────────────────────┘
               │
               ▼
-     🔧 Steps clearly defined
-     🎮 Full control over process
+     Steps clearly defined
+     Full control over process
 
 ╔═══════════════════════════════════════════════════════════════╗
-║                   📋 DECLARATIVE CODE 📋                     ║
+║                   DECLARATIVE CODE                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────┐
-│ users                                     │  📦 Start with data
-│   .where(age > 25)                        │  🔍 Filter by age
-│   .where(country == 'USA')                │  🔍 Filter by country
+│ users                                     │  Start with data
+│   .where(age > 25)                        │  Filter by age
+│   .where(country == 'USA')                │  Filter by country
 │                                           │
-│ 🎨 Describe the criteria, not the process │
-│ 📊 ~2 lines of code                       │
-│ 🎯 System handles: How to iterate/filter  │
+│ Describe the criteria, not the process    │
+│ ~2 lines of code                          │
+│ System handles: How to iterate/filter     │
 └───────────────────────────────────────────┘
               │
               ▼
-     ✨ What we want, not how
-     🎪 System handles implementation
+     What we want, not how
+     System handles implementation
 ```
 
 **Real-World Examples:**
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║         🌍 DECLARATIVE EXAMPLES IN DAILY LIFE 🌍             ║
+║         DECLARATIVE EXAMPLES IN DAILY LIFE                    ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-📝 HTML:
+HTML:
 ┌─────────────────────────────────────┐
 │ <button>Click Me</button>           │
 │                                     │
@@ -804,7 +807,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to draw it                │
 └─────────────────────────────────────┘
 
-🗄️ SQL:
+ SQL:
 ┌─────────────────────────────────────┐
 │ SELECT * FROM users WHERE age > 25  │
 │                                     │
@@ -812,7 +815,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to retrieve it            │
 └─────────────────────────────────────┘
 
-🎨 CSS:
+CSS:
 ┌─────────────────────────────────────┐
 │ .button { color: blue; }            │
 │                                     │
@@ -820,7 +823,7 @@ class UserProfile extends StatelessWidget {
 │   Not how to apply it               │
 └─────────────────────────────────────┘
 
-📱 React/Flutter:
+React/Flutter:
 ┌─────────────────────────────────────┐
 │ Widget build() {                    │
 │   return Text('Hello');             │
@@ -830,15 +833,15 @@ class UserProfile extends StatelessWidget {
 │   Not how to render it              │
 └─────────────────────────────────────┘
 
-🍕 Restaurant Analogy:
+Restaurant Analogy:
 ┌─────────────────────────────────────┐
 │ DECLARATIVE:                        │
-│ "I want a pepperoni pizza" 🍕       │
+│ "I want a pepperoni pizza"          │
 │                                     │
 │ IMPERATIVE:                         │
 │ "Take dough, roll it flat, spread   │
 │  sauce, add cheese, add pepperoni,  │
-│  bake at 450°F for 12 minutes" 🍕  │
+│  bake at 450°F for 12 minutes"      │
 └─────────────────────────────────────┘
 ```
 
@@ -932,11 +935,11 @@ String getLetterGrade(double average) {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║            📊 PROCEDURAL PROGRAM FLOW 📊                     ║
+║            PROCEDURAL PROGRAM FLOW                            ║
 ╚═══════════════════════════════════════════════════════════════╝
 
                     ┌────────────┐
-                    │  🎯 main() │
+                    │  main()    │
                     │   (Entry)  │
                     └─────┬──────┘
                           │
@@ -944,7 +947,7 @@ String getLetterGrade(double average) {
         │                 │                 │
         ▼                 ▼                 ▼
 ┌───────────────┐  ┌──────────────┐  ┌─────────────┐
-│ 🖨️ display   │  │ 🧮 calculate │  │ 📈 find     │
+│ display       │  │ calculate    │  │ find        │
 │   Grades()    │  │   Average()  │  │   Highest() │
 │ ─────────     │  │ ────────     │  │ ─────────   │
 │ Print all     │  │ Sum & divide │  │ Compare all │
@@ -952,13 +955,13 @@ String getLetterGrade(double average) {
                           │
                           ▼
                    ┌──────────────┐
-                   │ 🎓 getLetter │
+                   │ getLetter    │
                    │   Grade()    │
                    │ ────────     │
                    │ A, B, C, D, F│
                    └──────────────┘
 
-🔑 Key: Each procedure is a reusable unit that:
+Key: Each procedure is a reusable unit that:
    ✓ Performs one specific task
    ✓ Can be called multiple times
    ✓ Operates on shared data (grades list)
@@ -969,46 +972,46 @@ String getLetterGrade(double average) {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║             📊 PROCEDURAL PROGRAMMING 📊                     ║
+║             PROCEDURAL PROGRAMMING                            ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  📦 Data: [grades list] ◄────┐                               ║
+║  Data: [grades list] ◄────┐                                   ║
 ║                               │                               ║
-║  ⚙️ Procedures:               │ (All procedures access        ║
-║  ┌──────────────┐            │  the same data)               ║
+║  Procedures:                  │ (All procedures access        ║
+║  ┌──────────────┐             │  the same data)               ║
 ║  │ displayGrades│────────────┤                               ║
-║  └──────────────┘            │                               ║
-║  ┌──────────────┐            │                               ║
+║  └──────────────┘             │                               ║
+║  ┌──────────────┐             │                               ║
 ║  │ calcAverage  │────────────┤                               ║
-║  └──────────────┘            │                               ║
-║  ┌──────────────┐            │                               ║
+║  └──────────────┘             │                               ║
+║  ┌──────────────┐             │                               ║
 ║  │ findHighest  │────────────┘                               ║
-║  └──────────────┘                                            ║
+║  └──────────────┘                                             ║
 ║                                                               ║
-║  🎯 Separation: Data and functions are separate              ║
-║  📊 Structure: Top-down design                               ║
+║  Separation: Data and functions are separate                  ║
+║  Structure: Top-down design                                   ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 Compare with:
 
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏛️ OBJECT-ORIENTED 🏛️                         ║
+║              OBJECT-ORIENTED                                  ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  ┌────────────────────────────┐                              ║
-║  │  📚 GradeBook (Object)     │                              ║
-║  ├────────────────────────────┤                              ║
-║  │ 📦 Data:                   │                              ║
+║  ┌────────────────────────────┐                               ║
+║  │  GradeBook (Object)        │                              ║
+║  ├────────────────────────────┤                               ║
+║  │ Data:                      │                              ║
 ║  │  • grades: List<int>       │                              ║
-║  ├────────────────────────────┤                              ║
-║  │ ⚙️ Methods:                │                              ║
+║  ├────────────────────────────┤                               ║
+║  │ Methods:                   │                              ║
 ║  │  • display()               │                              ║
 ║  │  • calcAverage()           │                              ║
 ║  │  • findHighest()           │                              ║
-║  └────────────────────────────┘                              ║
+║  └────────────────────────────┘                               ║
 ║                                                               ║
-║  🎯 Encapsulation: Data and methods bundled together         ║
-║  📦 Structure: Object-based design                           ║
+║  Encapsulation: Data and methods bundled together             ║
+║  Structure: Object-based design                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
@@ -1016,37 +1019,37 @@ Compare with:
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║              🏗️ PROCEDURAL STRUCTURE 🏗️                     ║
+║              PROCEDURAL STRUCTURE                             ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 main()
   │
-  ├─► 📞 Call procedure_1(data)
+  ├─► Call procedure_1(data)
   │     │
-  │     └─► ⚙️ Process data
-  │         └─► 📤 Return result
+  │     └─► Process data
+  │         └─► Return result
   │
-  ├─► 📞 Call procedure_2(data)
+  ├─► Call procedure_2(data)
   │     │
-  │     └─► ⚙️ Process data
-  │         └─► 📤 Return result
+  │     └─► Process data
+  │         └─► Return result
   │
-  └─► 📞 Call procedure_3(data)
+  └─► Call procedure_3(data)
         │
-        └─► ⚙️ Process data
-            └─► 📤 Return result
+        └─► Process data
+            └─► Return result
 
 Key Characteristics:
 ┌─────────────────────────────────────────────┐
-│ 📐 Top-down design                          │
-│ 🔄 Structured programming                   │
-│ 📊 Data passed between procedures           │
-│ 🔧 Procedures are independent units         │
-│ ♻️ Code reusability through functions       │
-│ 📝 Sequential execution flow                │
+│ Top-down design                             │
+│ Structured programming                      │
+│ Data passed between procedures              │
+│ Procedures are independent units            │
+│ Code reusability through functions          │
+│ Sequential execution flow                   │
 └─────────────────────────────────────────────┘
 
-Real-World Analogy: 🏭 Assembly Line
+Real-World Analogy: Assembly Line
 ┌──────────┐    ┌──────────┐    ┌──────────┐
 │ Station 1│───►│ Station 2│───►│ Station 3│
 │   Cut    │    │   Bend   │    │   Weld   │
@@ -1064,76 +1067,76 @@ Let's solve the same problem using different paradigms to see how they differ.
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║          🎯 SAME PROBLEM, 3 DIFFERENT SOLUTIONS 🎯          ║
+║          SAME PROBLEM, 3 DIFFERENT SOLUTIONS                  ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-🎯 Problem: Find products under $50 and sum their prices
+Problem: Find products under $50 and sum their prices
 
-📥 Input: [Book:$25, Laptop:$850, Mouse:$15, Keyboard:$45, Monitor:$200]
+Input: [Book:$25, Laptop:$850, Mouse:$15, Keyboard:$45, Monitor:$200]
 
 ╔═══════════════════════════════════════════════════════════════╗
-║            💡 IMPERATIVE APPROACH 💡                         ║
+║            IMPERATIVE APPROACH                                ║
 ╠═══════════════════════════════════════════════════════════════╣
-║ Step 1: 📝 Create empty list                                  ║
-║ Step 2: 🔢 Create sum variable = 0                            ║
-║ Step 3: 🔄 Loop through products                              ║
-║   └─► ❓ If price < 50                                        ║
-║       ├─► ➕ Add to list                                      ║
-║       └─► 🧮 Add price to sum                                 ║
+║ Step 1: Create empty list                                     ║
+║ Step 2: Create sum variable = 0                               ║
+║ Step 3: Loop through products                                 ║
+║   └─► If price < 50                                           ║
+║       ├─► Add to list                                         ║
+║       └─► Add price to sum                                    ║
 ║                                                               ║
-║ 🎯 Focus: HOW to do it (explicit control)                    ║
-║ 📊 Lines of code: ~10                                         ║
-║ ⚙️ Control: 🟢🟢🟢🟢🟢 (Maximum - you control everything)     ║
-║ 📖 Readability: 🟡🟡🟡 (Medium - need to trace logic)        ║
+║ Focus: HOW to do it (explicit control)                        ║
+║ Lines of code: ~10                                            ║
+║ Control: (Maximum - you control everything)                   ║
+║ Readability: (Medium - need to trace logic)                   ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║         🏛️ OBJECT-ORIENTED APPROACH 🏛️                      ║
+║         OBJECT-ORIENTED APPROACH                              ║
 ╠═══════════════════════════════════════════════════════════════╣
-║ 📦 Product class with:                                        ║
+║ Product class with:                                           ║
 ║   • Properties: name, price                                   ║
 ║   • Method: isAffordable() ✓                                  ║
 ║                                                               ║
-║ 🛒 ShoppingCart class with:                                   ║
-║   • Method: getAffordableProducts() 🔍                        ║
-║   • Method: calculateTotal() 🧮                               ║
+║ ShoppingCart class with:                                      ║
+║   • Method: getAffordableProducts()                           ║
+║   • Method: calculateTotal()                                  ║
 ║                                                               ║
-║ 🎯 Focus: OBJECTS and their behaviors                        ║
-║ 📊 Lines of code: ~25 (but highly reusable!)                 ║
-║ ⚙️ Control: 🟡🟡🟡 (Medium - encapsulated logic)              ║
-║ 📖 Readability: 🟢🟢🟢🟢 (High - self-documenting)           ║
-║ ♻️ Reusability: 🟢🟢🟢🟢🟢 (Excellent!)                      ║
+║ Focus: OBJECTS and their behaviors                            ║
+║ Lines of code: ~25 (but highly reusable!)                     ║
+║ Control: (Medium - encapsulated logic)                        ║
+║ Readability: (High - self-documenting)                        ║
+║ Reusability: (Excellent!)                                     ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ╔═══════════════════════════════════════════════════════════════╗
-║           🧮 FUNCTIONAL APPROACH 🧮                           ║
+║           FUNCTIONAL APPROACH                                 ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║ products                                                      ║
-║   .where(price < 50)      ← 🔍 Filter                         ║
-║   .map(get price)         ← 🔄 Transform                      ║
-║   .reduce(sum)            ← ➕ Aggregate                       ║
+║   .where(price < 50)      ← Filter                            ║
+║   .map(get price)         ← Transform                         ║
+║   .reduce(sum)            ← Aggregate                         ║
 ║                                                               ║
-║ 🎯 Focus: TRANSFORMATION pipeline                            ║
-║ 📊 Lines of code: ~3 (most concise!)                          ║
-║ ⚙️ Control: 🔵 (Low - declarative style)                      ║
-║ 📖 Readability: 🟢🟢🟢🟢🟢 (Excellent - clear intent)        ║
-║ 🧪 Testability: 🟢🟢🟢🟢🟢 (Perfect - pure functions)        ║
+║ Focus: TRANSFORMATION pipeline                                ║
+║ Lines of code: ~3 (most concise!)                             ║
+║ Control: (Low - declarative style)                            ║
+║ Readability: (Excellent - clear intent)                       ║
+║ Testability: (Perfect - pure functions)                       ║
 ╚═══════════════════════════════════════════════════════════════╝
 
 ┌───────────────────────────────────────────────────────────────┐
-│                    📤 OUTPUT (All Approaches) 📤              │
+│                    OUTPUT (All Approaches)                    │
 ├───────────────────────────────────────────────────────────────┤
 │                                                               │
-│  ✅ Affordable Products:                                      │
-│     • Book: $25 📚                                            │
-│     • Mouse: $15 🖱️                                           │
-│     • Keyboard: $45 ⌨️                                        │
+│  Affordable Products:                                         │
+│     • Book: $25                                               │
+│     • Mouse: $15                                              │
+│     • Keyboard: $45                                           │
 │                                                               │
-│  💰 Total: $85                                                │
+│  Total: $85                                                   │
 │                                                               │
 └───────────────────────────────────────────────────────────────┘
 
-🏆 Winner depends on context:
+Winner depends on context:
   • Need speed? → Imperative
   • Building a system? → OOP
   • Processing data? → Functional
@@ -1314,15 +1317,15 @@ void main() {
 
 ```
 ╔═══════════════════════════════════════════════════════════════╗
-║        🤔 PARADIGM DECISION TREE 🤔                          ║
+║        PARADIGM DECISION TREE                                 ║
 ║        "Which approach should I use?"                         ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-                    🎯 Start: Analyze Your Problem
+                    Start: Analyze Your Problem
                               │
                               ▼
                   ┌───────────────────────┐
-                  │ ❓ Is it UI-related?  │
+                  │ Is it UI-related?     │
                   │    (Forms, layouts,   │
                   │     components)       │
                   └───────┬───────────────┘
@@ -1330,7 +1333,7 @@ void main() {
                   ┌───────┴──────┐
                   ▼              ▼
            ┌──────────┐    ┌─────────────────────┐
-           │📋DECLARATIVE│  │ ❓ Complex system   │
+           │DECLARATIVE│    │ Complex system      │
            │           │    │ with many entities? │
            │• Flutter  │    │ (Users, products,   │
            │• HTML/CSS │    │  orders...)         │
@@ -1339,7 +1342,7 @@ void main() {
                             ┌──────┴──────┐
                             ▼             ▼
                     ┌────────────┐  ┌──────────────────┐
-                    │ 🏛️ OOP    │  │ ❓ Data processing│
+                    │ OOP       │  │ Data processing   │
                     │           │  │ / transformation? │
                     │• Model    │  │ (Filter, map,     │
                     │  entities │  │  aggregate)       │
@@ -1348,7 +1351,7 @@ void main() {
                     └────────────┘  ┌────┴──────┐
                                     ▼           ▼
                               ┌──────────┐  ┌────────────┐
-                              │🧮FUNCTIONAL│ │ ❓ Simple  │
+                              │FUNCTIONAL│  │ Simple     │
                               │          │  │ sequential │
                               │• Pure    │  │ task?      │
                               │  functions│  └─────┬──────┘
@@ -1356,13 +1359,13 @@ void main() {
                               └──────────┘  ┌─────┴──────┐
                                             ▼            ▼
                                      ┌──────────┐  ┌──────────┐
-                                     │📊PROCEDURAL│ │💡IMPERATIVE│
+                                     │PROCEDURAL│  │IMPERATIVE│
                                      │          │  │          │
                                      │• Reusable│  │• Explicit│
                                      │  routines│  │  control │
                                      └──────────┘  └──────────┘
 
-Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | 💡 Imperative
+Legend: Declarative | OOP | Functional | Procedural | Imperative
 ```
 
 ### When to Use Object-Oriented Programming
@@ -1397,12 +1400,12 @@ Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | �
 ├─────────────┼────────────┼─────────────┼──────────────┼─────────────┤
 │             │            │             │              │             │
 │ IMPERATIVE  │    HOW     │    Low      │ Simple       │ Calculate   │
-│     🔧      │  (Steps)   │             │ algorithms   │ factorial   │
+│             │  (Steps)   │             │ algorithms   │ factorial   │
 │             │            │             │              │             │
 ├─────────────┼────────────┼─────────────┼──────────────┼─────────────┤
 │             │            │             │              │             │
 │    OOP      │  OBJECTS   │    High     │ Complex      │ Game with   │
-│     🏛️      │ (Entities) │             │ systems      │ characters  │
+│             │ (Entities) │             │ systems      │ characters  │
 │             │            │             │              │             │
 ├─────────────┼────────────┼─────────────┼──────────────┼─────────────┤
 │             │            │             │              │             │
@@ -1412,12 +1415,12 @@ Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | �
 ├─────────────┼────────────┼─────────────┼──────────────┼─────────────┤
 │             │            │             │              │             │
 │DECLARATIVE  │    WHAT    │    Low      │ UI, queries  │ Build form  │
-│     📋      │  (Result)  │             │              │ interface   │
+│             │  (Result)  │             │              │ interface   │
 │             │            │             │              │             │
 ├─────────────┼────────────┼─────────────┼──────────────┼─────────────┤
 │             │            │             │              │             │
 │PROCEDURAL   │ PROCEDURES │   Medium    │ Sequential   │ Process     │
-│     📊      │ (Routines) │             │ tasks        │ CSV file    │
+│             │ (Routines) │             │ tasks        │ CSV file    │
 │             │            │             │              │             │
 └─────────────┴────────────┴─────────────┴──────────────┴─────────────┘
 ```
@@ -1428,9 +1431,9 @@ Legend: 📋 Declarative | 🏛️ OOP | 🧮 Functional | 📊 Procedural | �
 Mobile App Development
 ┌────────────────────────────────┐
 │ UI Layer      → DECLARATIVE    │ (Flutter widgets)
-│ Business Logic → OOP            │ (Classes & objects)
-│ Data Transform → FUNCTIONAL     │ (Map, filter, reduce)
-│ State Updates  → IMPERATIVE     │ (Explicit changes)
+│ Business Logic → OOP           │ (Classes & objects)
+│ Data Transform → FUNCTIONAL    │ (Map, filter, reduce)
+│ State Updates  → IMPERATIVE    │ (Explicit changes)
 └────────────────────────────────┘
 
 Data Science Pipeline
@@ -1470,7 +1473,7 @@ Web Backend API
 **Best Practice Guidelines:**
 
 ```
-✅ DO:
+DO:
 ┌─────────────────────────────────────────────────────┐
 │ • Use OOP to model domain entities (User, Product)  │
 │ • Use functional methods for data transformation    │
@@ -1479,7 +1482,7 @@ Web Backend API
 │ • Choose paradigm based on problem domain           │
 └─────────────────────────────────────────────────────┘
 
-❌ DON'T:
+DON'T:
 ┌─────────────────────────────────────────────────────┐
 │ • Mix paradigms within a single function            │
 │ • Force OOP when simple functions would work        │
