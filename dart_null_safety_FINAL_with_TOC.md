@@ -1363,6 +1363,8 @@ maintaining the expressiveness that makes Dart productive and enjoyable.
 
 🌐 [Website](https://srdapp.rs) | 💼 [LinkedIn](https://www.linkedin.com/in/srdjanljustina/) | 💻 [GitHub](https://github.com/projekt)
 
+📱 My apps: [Where Am I](https://whereami.srdapp.rs) · [Weather Conditions](https://weather.srdapp.rs) · [MakeHabit](https://makehabit.srdapp.rs) · [Štedko](https://stedko.srdapp.rs)
+
 ---
 
 **Happy coding with null safety! 🎯✨**

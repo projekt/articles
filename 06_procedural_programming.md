@@ -274,6 +274,8 @@ Procedural programming provides a natural way to organize sequential tasks into 
 
 🌐 [Website](https://srdapp.rs) | 💼 [LinkedIn](https://www.linkedin.com/in/srdjanljustina/) | 💻 [GitHub](https://github.com/projekt)
 
+📱 My apps: [Where Am I](https://whereami.srdapp.rs) · [Weather Conditions](https://weather.srdapp.rs) · [MakeHabit](https://makehabit.srdapp.rs) · [Štedko](https://stedko.srdapp.rs)
+
 ---
 
 **Series Navigation:** [← Declarative Programming](05_declarative_programming.md) | Article 6 of 7 | Next: [Summary and Best Practices →](07_summary.md)
