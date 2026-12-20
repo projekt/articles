@@ -541,6 +541,8 @@ Remember: the best code is not the one that rigidly follows a single paradigm, b
 
 🌐 [Website](https://srdapp.rs) | 💼 [LinkedIn](https://www.linkedin.com/in/srdjanljustina/) | 💻 [GitHub](https://github.com/projekt)
 
+📱 My apps: [Where Am I](https://whereami.srdapp.rs) · [Weather Conditions](https://weather.srdapp.rs) · [MakeHabit](https://makehabit.srdapp.rs) · [Štedko](https://stedko.srdapp.rs)
+
 ---
 
 **Series Navigation:** [← Procedural Programming](06_procedural_programming.md) | Article 7 of 7
