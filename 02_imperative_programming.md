@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 2
 reading_time: "4 minutes"
+lang: "en"
+translation_key: "02_imperative_programming"
 canonical_url: "https://projekt.github.io/articles/02_imperative_programming/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_2_imperativno.md)
 
 # Programming Paradigms Series - Article 2: Imperative Programming
 

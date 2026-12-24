@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 5
 reading_time: "6 minutes"
+lang: "en"
+translation_key: "05_declarative_programming"
 canonical_url: "https://projekt.github.io/articles/05_declarative_programming/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_5_deklarativno.md)
 
 # Programming Paradigms Series - Article 5: Declarative Programming
 

@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 3
 reading_time: "5 minutes"
+lang: "en"
+translation_key: "03_oop"
 canonical_url: "https://projekt.github.io/articles/03_oop/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_3_oop.md)
 
 # Programming Paradigms Series - Article 3: Object-Oriented Programming (OOP)
 

@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 4
 reading_time: "7 minutes"
+lang: "en"
+translation_key: "04_functional_programming"
 canonical_url: "https://projekt.github.io/articles/04_functional_programming/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_4_funkcionalno.md)
 
 # Programming Paradigms Series - Article 4: Functional Programming
 

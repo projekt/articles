@@ -1,6 +1,6 @@
 ---
 title: "Tehnički članci na srpskom | Git, GitHub, Dart i razvoj softvera"
-description: "Tehnički članci Srđana Ljuštine na srpskom jeziku: Git i GitHub za programere koji rade sami, backup i oporavak, Dart i razvoj softvera."
+description: "Tehnički članci Srđana Ljuštine na srpskom jeziku: Git i GitHub za programere koji rade sami, backup i oporavak, programske paradigme u Dart-u i razvoj softvera."
 keywords: "Git, GitHub, backup, Dart, programiranje, razvoj softvera, srpski"
 author: "Srđan Ljuština"
 lang: "sr-Latn"
@@ -41,9 +41,24 @@ Praktična serija u 4 dela za programere koji rade sami: GitHub osnove koje stva
 |  3  | [Automatski backup GitHub repoa i automatska provera oporavka](github_serija_3_automatski_backup.md) | 10 min | Mirror koji se sam pravi, provera oporavka, GitHub Actions na GitLab |
 |  4  | [Za jedno popodne sam napravio backup 53 repoa. Evo svega što je puklo.](github_serija_4_53_repoa.md) | 10 min | Tokeni, macOS ._ fajlovi, bash 3.2 i 25.000 sitnih fajlova |
 
+### Programske paradigme u Dart-u
+
+Serija u 7 delova o različitim programskim paradigmama, sa praktičnim primerima u Dart-u, poređenjima iz svakodnevnog života i dijagramima.
+
+**⏱️ Ukupno čitanje: ~40 minuta**
+
+|  #  | Članak | Vreme | Opis |
+|:---:|:-------|:-----:|:-----|
+|  1  | [Šta su programske paradigme?](paradigme_1_sta_su_paradigme.md) | 4 min | Uvod u paradigme, pregled i glavne karakteristike |
+|  2  | [Imperativno programiranje](paradigme_2_imperativno.md) | 4 min | Programiranje korak po korak sa eksplicitnim tokom |
+|  3  | [Objektno orijentisano programiranje (OOP)](paradigme_3_oop.md) | 5 min | Klase, objekti i četiri stuba OOP-a |
+|  4  | [Funkcionalno programiranje](paradigme_4_funkcionalno.md) | 7 min | Čiste funkcije, nepromenljivost i funkcije višeg reda |
+|  5  | [Deklarativno programiranje](paradigme_5_deklarativno.md) | 6 min | Opiši šta želiš, a ne kako da se dobije |
+|  6  | [Proceduralno programiranje](paradigme_6_proceduralno.md) | 6 min | Organizovanje koda u procedure za višekratnu upotrebu |
+|  7  | [Kako izabrati pravu paradigmu](paradigme_7_rezime.md) | 10 min | Izbor paradigme i rad u više paradigmi |
+
 ### Uskoro na srpskom
 
-- **Programske paradigme u Dart-u** (7 delova) – [na engleskom](../index.md)
 - **SQL Server particionisanje tabela** – [na engleskom](../mssql_table_partitioning_guide.md)
 - **Git i GitHub, kompletan vodič** – [na engleskom](../git_github_complete_guide.md)
 - **Dart sound null safety** – [na engleskom](../dart_null_safety_FINAL_with_TOC.md)

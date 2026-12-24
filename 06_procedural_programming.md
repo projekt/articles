@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 6
 reading_time: "6 minutes"
+lang: "en"
+translation_key: "06_procedural_programming"
 canonical_url: "https://projekt.github.io/articles/06_procedural_programming/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_6_proceduralno.md)
 
 # Programming Paradigms Series - Article 6: Procedural Programming
 

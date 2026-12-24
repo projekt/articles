@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 7
 reading_time: "10 minutes"
+lang: "en"
+translation_key: "07_summary"
 canonical_url: "https://projekt.github.io/articles/07_summary/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_7_rezime.md)
 
 # Programming Paradigms Series - Article 7: Choosing the Right Paradigm - Summary and Best Practices
 

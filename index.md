@@ -53,6 +53,8 @@ A comprehensive 7-part series exploring different programming paradigms with pra
 
 **⏱️ Total Reading Time: ~40 minutes**
 
+🇷🇸 *Also available in Serbian (Latin):* [Programske paradigme u Dart-u](sr/index.md)
+
 |  #  | Article Title                                                                          | Time  | Description                                               |
 |:---:|:---------------------------------------------------------------------------------------|:-----:|:----------------------------------------------------------|
 |  1  | [What Are Programming Paradigms?](01_what_are_programming_paradigms.md)               | 4 min | Introduction to programming paradigms with overview and characteristics |

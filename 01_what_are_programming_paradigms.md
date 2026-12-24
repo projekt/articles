@@ -7,8 +7,12 @@ date: "2024-11-26"
 article_series: "Programming Paradigms"
 article_number: 1
 reading_time: "4 minutes"
+lang: "en"
+translation_key: "01_what_are_programming_paradigms"
 canonical_url: "https://projekt.github.io/articles/01_what_are_programming_paradigms/"
 ---
+
+🌐 **English** \| [Srpski](sr/paradigme_1_sta_su_paradigme.md)
 
 # Programming Paradigms Series - Article 1: What Are Programming Paradigms?
 
