@@ -28,6 +28,19 @@ Welcome to my collection of technical articles focused on Dart programming and s
 
 ## 📚 Article Series
 
+### GitHub for Solo Developers Series
+
+A practical 4-part series for solo developers: the GitHub basics you actually need, recovering from mistakes, automatic backups you can prove work, and a real case study of backing up 53 repos.
+
+**⏱️ Total Reading Time: ~35 minutes**
+
+|  #  | Article Title | Time | Description |
+|:---:|:--------------|:----:|:------------|
+|  1  | [GitHub Basics for Solo Developers](github_series_1_basics.md) | 6 min | Five terms, four commands, a good .gitignore and a protected account |
+|  2  | [GitHub as a Backup and Recovery Tool](github_series_2_backup_recovery.md) | 9 min | Restore, revert, reflog, tags, and the 3-2-1 rule |
+|  3  | [Automatic GitHub Backups (and Proving They Work)](github_series_3_automatic_backups.md) | 10 min | A self-building mirror, a recovery check, GitHub Actions to GitLab |
+|  4  | [I Backed Up 53 Repos in One Afternoon. Here's Everything That Broke.](github_series_4_53_repos.md) | 10 min | Tokens, macOS ._ files, bash 3.2 and 25,000 tiny files |
+
 ### Programming Paradigms Series
 
 A comprehensive 7-part series exploring different programming paradigms with practical Dart examples, real-world analogies, and visual diagrams. Perfect for developers wanting to understand different approaches to software development.
