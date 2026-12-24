@@ -5,8 +5,12 @@ keywords: "Git, GitHub, version control, git commands, branching, merging, pull 
 author: "Srđan Ljuština"
 date: "2024-11-26"
 reading_time: "25 minutes"
+lang: "en"
+translation_key: "git_github_complete_guide"
 canonical_url: "https://projekt.github.io/articles/git_github_complete_guide/"
 ---
+
+🌐 **English** \| [Srpski](sr/git_github_vodic.md)
 
 # Mastering Git & GitHub: A Complete Guide to Modern Version Control
 

@@ -12,7 +12,7 @@ canonical_url: "https://projekt.github.io/articles/sr/"
 
 # Tehnički članci na srpskom
 
-Ovde su srpske (latinica) verzije mojih tehničkih članaka. Prevodim ih postepeno. Članci koji još nisu prevedeni dostupni su [na engleskom](../index.md).
+Ovde su srpske (latinica) verzije mojih tehničkih članaka. Svi članci su dostupni i [na engleskom](../index.md).
 
 ---
 
@@ -61,7 +61,4 @@ Serija u 7 delova o različitim programskim paradigmama, sa praktičnim primerim
 
 - **[Particionisanje tabela u SQL Serveru](sql_particionisanje.md)** (30 min) – particione funkcije i šeme, klizeći prozor, SWITCH, eliminacija particija i dobre prakse
 - **[Sound null safety u Dart-u](dart_null_safety.md)** (20 min) – non-nullable tipovi, operatori ?, !, ?? i late, analiza toka, migracija i performanse
-
-### Uskoro na srpskom
-
-- **Git i GitHub, kompletan vodič** – [na engleskom](../git_github_complete_guide.md)
+- **[Git i GitHub: kompletan vodič](git_github_vodic.md)** (25 min) – osnove kontrole verzija, komande, grananje, pull request-ovi, rešavanje konflikata i dobre prakse

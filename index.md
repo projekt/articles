@@ -83,7 +83,7 @@ A comprehensive 7-part series exploring different programming paradigms with pra
 
 ### Git & GitHub
 
-- **[Mastering Git & GitHub: A Complete Guide to Modern Version Control](git_github_complete_guide.md)** - A comprehensive guide to Git and GitHub covering version control fundamentals, branching strategies, collaboration workflows, and best practices for developers.
+- **[Mastering Git & GitHub: A Complete Guide to Modern Version Control](git_github_complete_guide.md)** - A comprehensive guide to Git and GitHub covering version control fundamentals, branching strategies, collaboration workflows, and best practices for developers. 🇷🇸 [Srpski](sr/git_github_vodic.md)
 
 ### Dart Null Safety
 
