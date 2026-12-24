@@ -5,8 +5,12 @@ keywords: "Dart null safety, sound null safety, Flutter null safety, Dart progra
 author: "Srđan Ljuština"
 date: "2024-11-26"
 reading_time: "20 minutes"
+lang: "en"
+translation_key: "dart_null_safety_FINAL_with_TOC"
 canonical_url: "https://projekt.github.io/articles/dart_null_safety_FINAL_with_TOC/"
 ---
+
+🌐 **English** \| [Srpski](sr/dart_null_safety.md)
 
 # Mastering Dart's Sound Null Safety: Building Robust and High-Performance Applications
 

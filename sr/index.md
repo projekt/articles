@@ -60,8 +60,8 @@ Serija u 7 delova o različitim programskim paradigmama, sa praktičnim primerim
 ### Pojedinačni vodiči
 
 - **[Particionisanje tabela u SQL Serveru](sql_particionisanje.md)** (30 min) – particione funkcije i šeme, klizeći prozor, SWITCH, eliminacija particija i dobre prakse
+- **[Sound null safety u Dart-u](dart_null_safety.md)** (20 min) – non-nullable tipovi, operatori ?, !, ?? i late, analiza toka, migracija i performanse
 
 ### Uskoro na srpskom
 
 - **Git i GitHub, kompletan vodič** – [na engleskom](../git_github_complete_guide.md)
-- **Dart sound null safety** – [na engleskom](../dart_null_safety_FINAL_with_TOC.md)
