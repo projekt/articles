@@ -16,7 +16,7 @@ canonical_url: "https://projekt.github.io/articles/github_series_2_backup_recove
 
 ## Introduction
 
-Recently I compared all the projects on my disks with what was on GitHub, sure that everything was there. It wasn't. One work project had 12 commits and had never been connected to GitHub at all. An early version of my app MakeHabit had 6 commits that had never been pushed. One disk failure and those weeks of work would have disappeared without a trace, and I wouldn't even have known what I'd lost. That's when I realized that "I have GitHub" and "my work is on GitHub" are not the same sentence.
+Recently I compared all the projects on my disks with what was on GitHub, sure that everything was there. It wasn't. One work project had 12 commits and had never been connected to GitHub at all. An early version of my app [MakeHabit](https://makehabit.srdapp.rs/?utm_source=github-pages&utm_medium=article&utm_campaign=github-series-2) had 6 commits that had never been pushed. One disk failure and those weeks of work would have disappeared without a trace, and I wouldn't even have known what I'd lost. That's when I realized that "I have GitHub" and "my work is on GitHub" are not the same sentence.
 
 Most developers see GitHub as the place where you "upload code". I use it as a **time machine** and a **safe**: every version of every file, stored safely off my computer, available in seconds. This article covers the recipes I actually use, and also the **limits**: when GitHub is *not* a backup, and what to do then.
 
@@ -233,7 +233,7 @@ On servers you often see files like `index.php.backup`, `config.php.old`, `page.
 
 The real backup of your code is **the history in Git**. The server should hold only what's running, nothing more.
 
-I'll admit it's easier for me too, when I change a file on a server, to keep its backup as `*.old` or `*.backup`, but that's a no-no. Ironically, I even built an app for changing habits (MakeHabit), and I still haven't changed this one.
+I'll admit it's easier for me too, when I change a file on a server, to keep its backup as `*.old` or `*.backup`, but that's a no-no. Ironically, I even built an app for changing habits ([MakeHabit](https://makehabit.srdapp.rs/?utm_source=github-pages&utm_medium=article&utm_campaign=github-series-2)), and I still haven't changed this one.
 
 ## Where GitHub is NOT a backup
 
