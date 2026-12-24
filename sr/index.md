@@ -57,8 +57,11 @@ Serija u 7 delova o različitim programskim paradigmama, sa praktičnim primerim
 |  6  | [Proceduralno programiranje](paradigme_6_proceduralno.md) | 6 min | Organizovanje koda u procedure za višekratnu upotrebu |
 |  7  | [Kako izabrati pravu paradigmu](paradigme_7_rezime.md) | 10 min | Izbor paradigme i rad u više paradigmi |
 
+### Pojedinačni vodiči
+
+- **[Particionisanje tabela u SQL Serveru](sql_particionisanje.md)** (30 min) – particione funkcije i šeme, klizeći prozor, SWITCH, eliminacija particija i dobre prakse
+
 ### Uskoro na srpskom
 
-- **SQL Server particionisanje tabela** – [na engleskom](../mssql_table_partitioning_guide.md)
 - **Git i GitHub, kompletan vodič** – [na engleskom](../git_github_complete_guide.md)
 - **Dart sound null safety** – [na engleskom](../dart_null_safety_FINAL_with_TOC.md)

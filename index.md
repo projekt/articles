@@ -79,7 +79,7 @@ A comprehensive 7-part series exploring different programming paradigms with pra
 
 ### SQL Server Table Partitioning
 
-- **[Mastering SQL Server Table Partitioning: Scaling Databases for Performance](mssql_table_partitioning_guide.md)** - A comprehensive guide to SQL Server table partitioning covering partition functions, schemes, maintenance strategies, and performance optimization for large-scale databases.
+- **[Mastering SQL Server Table Partitioning: Scaling Databases for Performance](mssql_table_partitioning_guide.md)** - A comprehensive guide to SQL Server table partitioning covering partition functions, schemes, maintenance strategies, and performance optimization for large-scale databases. 🇷🇸 [Srpski](sr/sql_particionisanje.md)
 
 ### Git & GitHub
 
