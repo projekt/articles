@@ -6,7 +6,11 @@ author: "Srđan Ljuština"
 og:type: "website"
 og:image: "/articles/assets/og-image.png"
 canonical_url: "https://projekt.github.io/articles/"
+lang: "en"
+translation_key: "home"
 ---
+
+🌐 **English** | [Srpski](sr/index.md)
 
 # Programming Articles & Learning Notes
 
@@ -31,6 +35,8 @@ Welcome to my collection of technical articles focused on Dart programming and s
 ### GitHub for Solo Developers Series
 
 A practical 4-part series for solo developers: the GitHub basics you actually need, recovering from mistakes, automatic backups you can prove work, and a real case study of backing up 53 repos.
+
+🇷🇸 *Also available in Serbian (Latin):* [GitHub za solo programere](sr/index.md)
 
 **⏱️ Total Reading Time: ~35 minutes**
 

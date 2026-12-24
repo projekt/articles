@@ -4,11 +4,15 @@ description: "Recovery recipes I actually use: restore deleted files, find lost 
 keywords: "GitHub backup, git restore, git reflog, git revert, 3-2-1 backup rule, git mirror, git bundle"
 author: "Srđan Ljuština"
 date: "2026-12-24"
+lang: "en"
+translation_key: "github_series_2_backup_recovery"
 article_series: "GitHub for Solo Developers"
 article_number: 2
 reading_time: "9 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_2_backup_recovery/"
 ---
+
+🌐 **English** | [Srpski](sr/github_serija_2_backup_oporavak.md)
 
 # GitHub for Solo Developers - Part 2: GitHub as a Backup and Recovery Tool
 

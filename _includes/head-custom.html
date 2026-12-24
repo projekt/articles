@@ -1,0 +1,15 @@
+<!-- start custom head snippets -->
+
+<!-- Setup Google Analytics -->
+{% include head-custom-google-analytics.html %}
+
+{% if page.translation_key %}
+<!-- Jezičke verzije (hreflang) -->
+{% assign versions = site.pages | where: "translation_key", page.translation_key %}
+{% for v in versions %}
+<link rel="alternate" hreflang="{{ v.lang | default: site.lang }}" href="{{ v.url | absolute_url }}" />
+{% if v.lang == "en" %}<link rel="alternate" hreflang="x-default" href="{{ v.url | absolute_url }}" />{% endif %}
+{% endfor %}
+{% endif %}
+
+<!-- end custom head snippets -->

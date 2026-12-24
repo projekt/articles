@@ -4,11 +4,15 @@ description: "A local mirror that builds itself (cron/launchd), a recovery check
 keywords: "automatic GitHub backup, git mirror, GitHub Actions, GitLab mirror, launchd, cron, backup verification"
 author: "Srđan Ljuština"
 date: "2026-12-24"
+lang: "en"
+translation_key: "github_series_3_automatic_backups"
 article_series: "GitHub for Solo Developers"
 article_number: 3
 reading_time: "10 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_3_automatic_backups/"
 ---
+
+🌐 **English** | [Srpski](sr/github_serija_3_automatski_backup.md)
 
 # GitHub for Solo Developers - Part 3: Automatic GitHub Backups (and Proving They Work)
 

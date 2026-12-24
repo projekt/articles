@@ -4,11 +4,15 @@ description: "A real backup of 53 repos to GitLab, an SSD and an old USB stick: 
 keywords: "GitHub backup, GitLab, exFAT, macOS, bash 3.2, git archive, backup lessons"
 author: "Srđan Ljuština"
 date: "2026-12-24"
+lang: "en"
+translation_key: "github_series_4_53_repos"
 article_series: "GitHub for Solo Developers"
 article_number: 4
 reading_time: "10 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_4_53_repos/"
 ---
+
+🌐 **English** | [Srpski](sr/github_serija_4_53_repoa.md)
 
 # GitHub for Solo Developers - Part 4: I Backed Up 53 Repos in One Afternoon. Here's Everything That Broke.
 

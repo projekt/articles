@@ -4,11 +4,15 @@ description: "The minimum a solo developer needs to use Git and GitHub every day
 keywords: "Git, GitHub, solo developer, gitignore, git basics, version control, SSH key, 2FA"
 author: "Srđan Ljuština"
 date: "2026-12-24"
+lang: "en"
+translation_key: "github_series_1_basics"
 article_series: "GitHub for Solo Developers"
 article_number: 1
 reading_time: "6 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_1_basics/"
 ---
+
+🌐 **English** | [Srpski](sr/github_serija_1_osnove.md)
 
 # GitHub for Solo Developers - Part 1: GitHub Basics for Solo Developers
 
