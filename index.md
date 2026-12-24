@@ -10,7 +10,7 @@ lang: "en"
 translation_key: "home"
 ---
 
-🌐 **English** | [Srpski](sr/index.md)
+🌐 **English** \| [Srpski](sr/index.md)
 
 # Programming Articles & Learning Notes
 

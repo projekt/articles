@@ -12,7 +12,7 @@ reading_time: "10 minuta"
 canonical_url: "https://projekt.github.io/articles/sr/github_serija_4_53_repoa/"
 ---
 
-🌐 [English](../github_series_4_53_repos.md) | **Srpski**
+🌐 [English](../github_series_4_53_repos.md) \| **Srpski**
 
 # GitHub za solo programere – deo 4: Za jedno popodne sam napravio backup 53 repoa. Evo svega što je puklo.
 

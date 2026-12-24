@@ -12,7 +12,7 @@ reading_time: "10 minuta"
 canonical_url: "https://projekt.github.io/articles/sr/github_serija_3_automatski_backup/"
 ---
 
-🌐 [English](../github_series_3_automatic_backups.md) | **Srpski**
+🌐 [English](../github_series_3_automatic_backups.md) \| **Srpski**
 
 # GitHub za solo programere – deo 3: Automatski backup GitHub repoa i automatska provera oporavka
 

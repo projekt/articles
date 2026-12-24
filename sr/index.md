@@ -8,7 +8,7 @@ translation_key: "home"
 canonical_url: "https://projekt.github.io/articles/sr/"
 ---
 
-🌐 [English](../index.md) | **Srpski**
+🌐 [English](../index.md) \| **Srpski**
 
 # Tehnički članci na srpskom
 

@@ -12,7 +12,7 @@ reading_time: "9 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_2_backup_recovery/"
 ---
 
-🌐 **English** | [Srpski](sr/github_serija_2_backup_oporavak.md)
+🌐 **English** \| [Srpski](sr/github_serija_2_backup_oporavak.md)
 
 # GitHub for Solo Developers - Part 2: GitHub as a Backup and Recovery Tool
 

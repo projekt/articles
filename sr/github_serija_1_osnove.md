@@ -12,7 +12,7 @@ reading_time: "6 minuta"
 canonical_url: "https://projekt.github.io/articles/sr/github_serija_1_osnove/"
 ---
 
-🌐 [English](../github_series_1_basics.md) | **Srpski**
+🌐 [English](../github_series_1_basics.md) \| **Srpski**
 
 # GitHub za solo programere – deo 1: GitHub osnove za programera koji radi sam
 

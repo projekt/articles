@@ -12,7 +12,7 @@ reading_time: "6 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_1_basics/"
 ---
 
-🌐 **English** | [Srpski](sr/github_serija_1_osnove.md)
+🌐 **English** \| [Srpski](sr/github_serija_1_osnove.md)
 
 # GitHub for Solo Developers - Part 1: GitHub Basics for Solo Developers
 

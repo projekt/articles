@@ -12,7 +12,7 @@ reading_time: "9 minuta"
 canonical_url: "https://projekt.github.io/articles/sr/github_serija_2_backup_oporavak/"
 ---
 
-🌐 [English](../github_series_2_backup_recovery.md) | **Srpski**
+🌐 [English](../github_series_2_backup_recovery.md) \| **Srpski**
 
 # GitHub za solo programere – deo 2: GitHub kao backup i alat za oporavak
 

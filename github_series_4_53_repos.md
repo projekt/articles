@@ -12,7 +12,7 @@ reading_time: "10 minutes"
 canonical_url: "https://projekt.github.io/articles/github_series_4_53_repos/"
 ---
 
-🌐 **English** | [Srpski](sr/github_serija_4_53_repoa.md)
+🌐 **English** \| [Srpski](sr/github_serija_4_53_repoa.md)
 
 # GitHub for Solo Developers - Part 4: I Backed Up 53 Repos in One Afternoon. Here's Everything That Broke.
 
